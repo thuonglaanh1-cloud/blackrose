@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlackRose Risk Disclosure</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="images/logo_blackrose.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/logo_blackrose.png">
+    <link rel="apple-touch-icon" href="images/logo_blackrose.png">
+    <link rel="stylesheet" href="css/style.css?v=253">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-image: url('images/background.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.65);
+            z-index: 0;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="privacy-page risk-page">
+    <div class="privacy-overlay"></div>
+
+    <!-- Fixed Header Navigation -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="nav-logo">
+                    <a href="index.html#home" class="logo-link">
+                        <img src="images/logo_blackrose.png?v=2" alt="Black Rose" class="logo-image">
+                    </a>
+                </div>
+
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html#features" class="nav-link" data-i18n="nav.features">FEATURES</a></li>
+                    <!-- <li><a href="index.html#team" class="nav-link" data-i18n="nav.teams">TEAMS</a></li> -->
+                    <li><a href="index.html#testimonials" class="nav-link" data-i18n="nav.testimonials">TESTIMONIALS</a></li>
+                    <li><a href="index.html#pricing" class="nav-link" data-i18n="nav.pricing">PRICING</a></li>
+                    <li><a href="index.html#partners" class="nav-link" data-i18n="nav.partners">PARTNERS</a></li>
+                    <li><a href="index.html#faq" class="nav-link" data-i18n="nav.faq">FAQ</a></li>
+                    <li><a href="blog.html" class="nav-link">BLOG</a></li>
+
+                    <li class="mobile-menu-cta">
+                        <a href="https://t.me/black_rosetrading" target="_blank" class="btn-mobile-join">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.67-.52.36-.99.53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.37-.49 1.03-.74 4.04-1.76 6.74-2.92 8.09-3.49 3.85-1.61 4.65-1.89 5.17-1.9.11 0 .37.03.54.17.14.12.18.28.2.44.02.09.04.33.02.51z"/>
+                            </svg>
+                            JOIN BLACK ROSE
+                        </a>
+                    </li>
+
+                    <li class="mobile-menu-rating">
+                        <svg class="trustpilot-icon" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#C9A963"/>
+                        </svg>
+                        <span>5/5 ★ 52+ Reviews</span>
+                    </li>
+                </ul>
+
+                <div class="nav-right">
+                    <div class="nav-actions">
+                        <a href="https://t.me/black_rosetrading" target="_blank" class="btn btn-discord">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.67-.52.36-.99.53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.37-.49 1.03-.74 4.04-1.76 6.74-2.92 8.09-3.49 3.85-1.61 4.65-1.89 5.17-1.9.11 0 .37.03.54.17.14.12.18.28.2.44.02.09.04.33.02.51z"/>
+                            </svg>
+                            <span data-i18n="nav.join">JOIN BLACK ROSE</span>
+                        </a>
+                    </div>
+
+                    <div class="language-selector">
+                        <button class="language-btn" id="language-btn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <line x1="2" y1="12" x2="22" y2="12"/>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                            </svg>
+                            <span id="current-lang">EN</span>
+                        </button>
+                        <div class="language-dropdown" id="language-dropdown">
+                            <button class="language-option" data-lang="en">
+                                <span class="flag">EN</span>
+                                <span>English</span>
+                            </button>
+                            <button class="language-option" data-lang="vi">
+                                <span class="flag">VI</span>
+                                <span>Vietnamese</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="hamburger" id="nav-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Partner Ticker -->
+    <div class="partner-ticker">
+        <div class="ticker-track">
+            <div class="ticker-content">
+                <span class="ticker-item">
+                    <img src="images/binance.svg" alt="Binance">
+                    <a href="https://accounts.binance.com/register" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/bitget.svg" alt="Bitget">
+                    <a href="https://partner.bitget.com/bg/71DEMU" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/bybit.svg" alt="Bybit">
+                    <a href="https://www.bybit.com/en/sign-up" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/okx.PNG" alt="OKX">
+                    <a href="https://www.okx.com/join" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/binance.svg" alt="Binance">
+                    <a href="https://accounts.binance.com/register" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/bitget.svg" alt="Bitget">
+                    <a href="https://partner.bitget.com/bg/71DEMU" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/bybit.svg" alt="Bybit">
+                    <a href="https://www.bybit.com/en/sign-up" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/okx.PNG" alt="OKX">
+                    <a href="https://www.okx.com/join" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <main class="privacy-main">
+        <section class="privacy-hero">
+            <div class="privacy-eye risk-eye">
+                <span></span>
+            </div>
+            <div class="privacy-hero-text">
+                <p class="privacy-label" data-i18n="risk.label">{ RISK DISCLOSURE }</p>
+                <h1 data-i18n="risk.title">Risk Disclosure Statement for Futures, Forex, Crypto, and Options</h1>
+                <p class="privacy-updated" data-i18n="risk.updated">Last updated: November 14th 2025</p>
+            </div>
+        </section>
+
+        <section class="privacy-content">
+            <article class="privacy-article">
+                <p data-i18n="risk.intro.p1">This brief statement does not disclose all of the risks and other significant aspects of trading in futures, crypto, forex, and options. In light of the risks, you should undertake such transactions only if you understand the nature of the contracts (and contractual relationships) into which you are entering and the extent of your exposure to risk. Trading in futures, crypto, forex, and options is not suitable for many members of the public. You should carefully consider whether trading is appropriate for you in light of your experience, objectives, financial resources, and other relevant circumstances.</p>
+            </article>
+
+            <article class="privacy-article">
+                <h2 data-i18n="risk.testimonials.title">Testimonials Disclosure</h2>
+                <p data-i18n="risk.testimonials.p1">Testimonials appearing on this website may not be representative of other clients or customers and are not a guarantee of future performance or success. Trading involves risk and no representation is being made that any account will or is likely to achieve profits similar to those discussed.</p>
+            </article>
+
+            <article class="privacy-article">
+                <h2 data-i18n="risk.futures.title">Futures</h2>
+                <h3 data-i18n="risk.futures.leverage.title">Effect of Leverage or Gearing</h3>
+                <p data-i18n="risk.futures.leverage.p1">Transactions in futures carry a high degree of risk. The amount of initial margin is small relative to the value of the futures contract, so transactions are "leveraged." A relatively small market movement will have a proportionately larger impact on the funds you have deposited or will have to deposit: this may work against you as well as for you.</p>
+                <h3 data-i18n="risk.futures.reducing.title">Risk-Reducing Orders or Strategies</h3>
+                <p data-i18n="risk.futures.reducing.p1">The placing of certain orders, such as "stop-loss" or "stop-limit" orders, may not be effective because market conditions may make it impossible to execute such orders. Strategies using combinations of positions, such as "spreads" or "straddles," may be as risky as taking simple "long" or "short" positions.</p>
+            </article>
+
+            <article class="privacy-article">
+                <h2 data-i18n="risk.crypto.title">Crypto</h2>
+                <p data-i18n="risk.crypto.p1">Trading cryptocurrencies carries a high level of risk and may not be suitable for all investors. The high degree of volatility and the potential for losses exceeding the initial investment mean that only experienced investors with a high risk tolerance should engage in crypto trading. Before deciding to invest, carefully consider investment objectives, level of experience, and risk appetite.</p>
+            </article>
+
+            <article class="privacy-article">
+                <h2 data-i18n="risk.forex.title">Forex</h2>
+                <p data-i18n="risk.forex.p1">Trading foreign exchange on margin carries a high level of risk and may not be suitable for all investors. The high degree of leverage can work against you as well as for you. Before deciding to invest, consider your investment objectives, level of experience, and risk appetite. The possibility exists that you could sustain a loss of some or all of your initial investment and therefore you should not invest money that you cannot afford to lose.</p>
+            </article>
+
+            <article class="privacy-article">
+                <h2 data-i18n="risk.options.title">Options</h2>
+                <h3 data-i18n="risk.options.variable.title">Variable Degree of Risk</h3>
+                <p data-i18n="risk.options.variable.p1">Transactions in options carry a high degree of risk. Purchasers and sellers of options should familiarize themselves with the type of option (i.e., put or call) they contemplate trading and the associated risks. You should calculate how much the value of the options must increase for your position to become profitable, taking into account the premium and all transaction costs.</p>
+            </article>
+
+            <article class="privacy-article">
+                <h2 data-i18n="risk.additional.title">Additional Risks Common to Futures, Crypto, Forex, and Options</h2>
+                <h3 data-i18n="risk.additional.terms.title">Terms and Conditions of Contracts</h3>
+                <p data-i18n="risk.additional.terms.p1">Ask BlackRose Trading about the terms and conditions of the specific contracts you are trading and associated obligations. Under certain circumstances, the specifications of outstanding contracts may be modified by the exchange or clearing house to reflect changes in the underlying interest.</p>
+                <h3 data-i18n="risk.additional.suspension.title">Suspension or Restriction of Trading and Pricing Relationships</h3>
+                <p data-i18n="risk.additional.suspension.p1">Market conditions and/or the operation of the rules of certain markets may increase the risk of loss by making it difficult or impossible to effect transactions or liquidate/offset positions. This is particularly true in highly volatile crypto markets.</p>
+                <h3 data-i18n="risk.additional.deposits.title">Deposited Cash and Property</h3>
+                <p data-i18n="risk.additional.deposits.p1">You should familiarize yourself with the protections accorded money or other property you deposit for domestic and foreign transactions, particularly in the event of a firm insolvency or bankruptcy.</p>
+                <h3 data-i18n="risk.additional.fees.title">Commission and Other Charges</h3>
+                <p data-i18n="risk.additional.fees.p1">Before you begin to trade, obtain a clear explanation of all commission, fees, and other charges for which you will be liable. These charges will affect your net profit or increase your loss.</p>
+                <h3 data-i18n="risk.additional.currency.title">Currency Risks</h3>
+                <p data-i18n="risk.additional.currency.p1">The profit or loss in transactions in foreign currency-denominated contracts will be affected by fluctuations in currency rates where there is a need to convert from the currency denomination of the contract to another currency.</p>
+                <h3 data-i18n="risk.additional.electronic.title">Electronic Trading</h3>
+                <p data-i18n="risk.additional.electronic.p1">Trading on an electronic trading system may differ from traditional trading methods. You will be exposed to risks associated with the system, including the failure of hardware and software.</p>
+                <h3 data-i18n="risk.additional.offexchange.title">Off-Exchange Transactions</h3>
+                <p data-i18n="risk.additional.offexchange.p1">In some jurisdictions, firms are permitted to effect off-exchange transactions. These may involve increased risks and may be less regulated or subject to a separate regulatory regime.</p>
+            </article>
+        </section>
+
+        <div class="privacy-actions">
+            <a href="index.html" class="privacy-back-button" data-i18n="risk.back">Back Home</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="footer-logo">
+                        <a href="index.html#home" class="footer-logo-link">
+                            <img src="images/logo_blackrose.png?v=2" alt="Black Rose" class="footer-logo-image">
+                        </a>
+                    </div>
+                    <p class="footer-tagline" data-i18n="footer.tagline" data-i18n-html>Where Trader's are<br>Engineered.</p>
+                </div>
+
+                <div class="footer-center">
+                    <div class="footer-section">
+                        <h4 class="footer-section-title" data-i18n="footer.nav.title">NAVIGATION</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html#features" data-i18n="nav.features">FEATURES</a></li>
+                            <!-- <li><a href="index.html#teams" data-i18n="nav.teams">TEAMS</a></li> -->
+                            <li><a href="index.html#pricing" data-i18n="nav.pricing">PRICING</a></li>
+                            <li><a href="index.html#testimonials" data-i18n="nav.testimonials">TESTIMONIALS</a></li>
+                            <li><a href="index.html#partners" data-i18n="nav.partners">PARTNERS</a></li>
+                            <li><a href="index.html#faq" data-i18n="nav.faq">FAQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-right">
+                    <div class="footer-section">
+                        <h4 class="footer-section-title" data-i18n="footer.follow.title">FOLLOW US</h4>
+                        <ul class="footer-links">
+                            <li><a href="#twitter" data-i18n="footer.twitter">TWITTER (X)</a></li>
+                            <li><a href="#instagram" data-i18n="footer.instagram">INSTAGRAM</a></li>
+                            <li><a href="#youtube" data-i18n="footer.youtube">YOUTUBE</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Legal Disclaimer Section -->
+    <section class="legal-bar">
+        <div class="container">
+            <div class="legal-top">
+                <p class="legal-copy">&copy; 2025 BlackRose Trading. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="#cookie">Cookie Policy</a>
+                </div>
+                <a href="#contact" class="legal-credit">
+                    <span class="legal-credit-icon" aria-hidden="true">
+                        <svg viewBox="0 0 32 32" role="presentation" focusable="false">
+                            <path d="M6 20L20 6l6 6L12 26l-6 0 0-6z" />
+                            <path d="M6 26h6" />
+                        </svg>
+                    </span>
+                    <span>Website Made By <strong>CUNIUNHIM</strong></span>
+                </a>
+            </div>
+            <p class="legal-disclaimer">
+                Futures and forex trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the initial investment.
+                Risk capital is money that can be lost without jeopardizing ones' financial security or life style. Only risk capital should be used for trading and only those
+                with sufficient risk capital should consider trading. Testimonials appearing on this website may not be representative of other clients or customers and are not
+                a guarantee of future performance or success. Past performance is not necessarily indicative of future results. <a href="risk.html">View Full Risk Disclosure.</a>
+            </p>
+        </div>
+    </section>
+    <script src="js/i18n.js?v=13"></script>
+    <script src="js/main.js?v=9"></script>
+</body>
+</html>
+

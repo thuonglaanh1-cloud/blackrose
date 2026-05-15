@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlackRose FX — Mentor 1:1 Private Access</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  background:#060608;
+  background-image:url('images/background.jpg');
+  background-size:cover;background-position:center;
+  background-attachment:fixed;background-repeat:no-repeat;
+  color:#e2ddd4;
+  font-family:'Be Vietnam Pro','Inter',sans-serif;
+  font-weight:400;line-height:1.75;overflow-x:hidden
+}
+body::before{
+  content:'';position:fixed;inset:0;
+  background:rgba(0,0,0,0.72);
+  z-index:0;pointer-events:none
+}
+
+:root{
+  --gold:#C9A963;--gold-l:#e8c97a;--gold-d:#a07830;
+  --blue:#1a6bff;--blue-l:#4d8fff;--blue-pale:rgba(26,107,255,.08);
+  --red:#e03b2f;--green:#22c55e;
+  --muted:#8a8070;--border:rgba(201,169,99,.14);
+  --card:#0e0e12;--surface:#0a0a0e;
+  --font:'Be Vietnam Pro','Inter',sans-serif;
+}
+
+
+/* TICKER */
+.ticker{overflow:hidden;background:#07070a;border-bottom:1px solid var(--border);padding:10px 0;position:sticky;top:0;z-index:100}
+.ticker-track{display:flex;gap:48px;animation:tick 32s linear infinite;white-space:nowrap;width:max-content}
+.ticker-item{font-family:'Be Vietnam Pro',sans-serif;font-size:11.5px;letter-spacing:.2em;color:var(--gold);opacity:.85;display:inline-flex;align-items:center;gap:14px;flex-shrink:0;font-weight:600}
+.ticker-item::before{content:'\25C6';font-size:5px}
+.tick-up{color:#22c55e;opacity:.8}
+.tick-dn{color:#e03b2f;opacity:.8}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* HERO */
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:clamp(60px,8vw,100px) clamp(20px,5vw,60px) clamp(50px,7vw,80px);position:relative;overflow:hidden;gap:0}
+.hero-bg{position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 90% 70% at 50% -10%,rgba(26,107,255,.06) 0%,transparent 60%),
+    radial-gradient(ellipse 60% 50% at 10% 80%,rgba(201,169,99,.05) 0%,transparent 55%),
+    radial-gradient(ellipse 50% 40% at 90% 60%,rgba(201,169,99,.04) 0%,transparent 50%);}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(201,169,99,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(201,169,99,.025) 1px,transparent 1px);background-size:60px 60px;pointer-events:none}
+.hero-line-t{position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--blue-l) 25%,var(--gold) 50%,var(--blue-l) 75%,transparent);opacity:.35}
+.hero-line-b{position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(201,169,99,.2),transparent)}
+
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(26,107,255,.3);background:rgba(26,107,255,.06);padding:6px 18px;font-family:'Be Vietnam Pro',sans-serif;font-size:9px;letter-spacing:.22em;color:var(--blue-l);text-transform:uppercase;margin-bottom:20px;animation:fadeUp .8s ease both;font-weight:600}
+.badge::before,.badge::after{content:'\25C6';font-size:5px;opacity:.5}
+
+.hero-logo{width:clamp(110px,17vw,170px);height:clamp(110px,17vw,170px);object-fit:contain;margin-bottom:14px;animation:fadeUp .9s ease .1s both;filter:brightness(0.75) drop-shadow(0 0 28px rgba(201,169,99,.22))}
+
+.hero-brand{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(28px,6vw,72px);font-weight:800;letter-spacing:.08em;color:#f0ece0;line-height:1;animation:fadeUp 1s ease .2s both;text-transform:uppercase;margin-top:4px}
+.hero-fx{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(9px,1.5vw,12px);letter-spacing:.35em;color:var(--blue-l);margin-top:6px;margin-bottom:0;animation:fadeUp 1s ease .25s both;font-weight:600;opacity:.85}
+.hero-service{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(36px,8vw,90px);font-style:italic;font-weight:300;color:var(--gold);letter-spacing:.02em;line-height:1;animation:fadeUp 1s ease .3s both;margin-top:10px;margin-bottom:4px}
+.hero-sub{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(13px,2vw,17px);color:var(--muted);margin:22px auto 38px;max-width:520px;line-height:1.7;animation:fadeUp 1s ease .38s both}
+
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:28px;margin-top:18px;animation:fadeUp 1s ease .44s both}
+.tag-pill{font-family:'Be Vietnam Pro',sans-serif;font-size:9px;letter-spacing:.16em;padding:5px 14px;border:1px solid;text-transform:uppercase;font-weight:600}
+.tag-gold{color:var(--gold);border-color:rgba(201,169,99,.35);background:rgba(201,169,99,.06)}
+.tag-blue{color:var(--blue-l);border-color:rgba(77,143,255,.35);background:rgba(26,107,255,.06)}
+.tag-green{color:var(--green);border-color:rgba(34,197,94,.35);background:rgba(34,197,94,.06)}
+
+.divider{display:flex;align-items:center;gap:12px;width:min(200px,70%);margin:0 auto 24px;animation:fadeUp 1s ease .5s both}
+.divider::before{content:'';flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.divider::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+.divider span{color:var(--gold);font-size:10px}
+
+.hero-stats{display:flex;gap:clamp(24px,5vw,56px);justify-content:center;flex-wrap:wrap;animation:fadeUp 1s ease .55s both;margin-top:4px}
+.stat{text-align:center;position:relative}
+.stat+.stat::before{content:'';position:absolute;left:clamp(-12px,-2.5vw,-6px);top:10%;bottom:10%;width:1px;background:var(--border)}
+.stat-v{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(32px,6vw,48px);font-weight:800;color:var(--gold);line-height:1}
+.stat-l{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(8px,1.3vw,10px);letter-spacing:.1em;color:rgba(255,255,255,0.5);margin-top:6px;text-transform:uppercase;line-height:1.55;font-weight:600}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+
+/* LAYOUT */
+.section{padding:clamp(56px,8vw,96px) clamp(20px,5vw,60px);max-width:1100px;margin:0 auto;position:relative;z-index:1}
+.full{max-width:100%;padding:clamp(56px,8vw,96px) clamp(20px,5vw,60px);position:relative;z-index:1}
+.full .inner{max-width:1100px;margin:0 auto}
+
+.gold-rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),var(--gold-l),var(--gold),transparent);opacity:.35}
+.blue-rule{height:1px;background:linear-gradient(90deg,transparent,var(--blue-l),var(--blue-l),transparent);opacity:.2}
+
+.sec-tag{font-family:'Be Vietnam Pro',sans-serif;font-size:9px;font-weight:700;letter-spacing:.28em;color:var(--gold);text-transform:uppercase;display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.sec-tag::after{content:'';flex:0 0 30px;height:1px;background:var(--gold);opacity:.4}
+.sec-tag.center{justify-content:center}
+.sec-tag.center::after,.sec-tag.center::before{content:'';flex:0 0 30px;height:1px;background:var(--gold);opacity:.4}
+.sec-tag.blue{color:var(--blue-l)}
+.sec-tag.blue::after,.sec-tag.blue::before{background:var(--blue-l)}
+
+.sec-title{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(24px,4.5vw,48px);font-weight:800;line-height:1.15;color:#f0ece0;margin-bottom:14px}
+.sec-title em{font-style:italic;color:var(--gold);font-weight:300}
+.sec-title.center{text-align:center}
+.sec-title.blue em{color:var(--blue-l)}
+.sec-body{font-size:clamp(14.5px,2vw,17px);color:var(--muted);line-height:1.9;margin-bottom:14px}
+
+/* SECTION BACKGROUNDS */
+.markets-bg{background:rgba(10,10,14,.75);border-top:1px solid var(--border);border-bottom:1px solid var(--border);backdrop-filter:blur(4px)}
+.macro-bg{background:rgba(9,9,13,.8);border-top:1px solid var(--border);backdrop-filter:blur(4px)}
+.benefits-bg{background:rgba(10,10,14,.7);backdrop-filter:blur(4px)}
+.price-wrap{background:rgba(8,8,12,.85);border-top:1px solid var(--border);padding:clamp(56px,8vw,96px) clamp(20px,5vw,60px);overflow:hidden;position:relative;backdrop-filter:blur(4px)}
+.pay-wrap{background:rgba(10,10,14,.8);border-top:1px solid var(--border);padding:clamp(56px,8vw,80px) clamp(20px,5vw,60px);backdrop-filter:blur(4px)}
+
+/* MARKETS */
+.markets-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:2px;margin-top:44px}
+.market-col{background:rgba(14,14,18,.9);padding:clamp(24px,4vw,36px) clamp(20px,3vw,30px);border:1px solid var(--border)}
+.market-col-head{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--border)}
+.mch-icon{font-size:24px}
+.mch-title{font-family:'Be Vietnam Pro',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--gold);text-transform:uppercase;font-weight:700}
+.mch-sub{font-size:13px;color:var(--muted);margin-top:3px}
+.asset-list{display:grid;gap:10px}
+.asset-item{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.05);transition:border-color .3s}
+.asset-item:hover{border-color:rgba(201,169,99,.3)}
+.asset-name{font-family:'Be Vietnam Pro',sans-serif;font-size:12.5px;letter-spacing:.06em;color:#d8d0c0;font-weight:700}
+.asset-signal{font-family:'Be Vietnam Pro',sans-serif;font-size:10px;letter-spacing:.08em;padding:4px 10px;border:1px solid;font-weight:700}
+.s-sell{color:var(--red);border-color:rgba(224,59,47,.35);background:rgba(224,59,47,.07)}
+.s-buy{color:var(--green);border-color:rgba(34,197,94,.35);background:rgba(34,197,94,.07)}
+.s-watch{color:var(--blue-l);border-color:rgba(77,143,255,.3);background:rgba(26,107,255,.07)}
+.asset-note{font-size:13px;color:var(--muted);font-style:italic;margin-top:5px;padding:0 2px}
+
+/* STRATEGY CARDS - lab-card style */
+.strategy-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+.strat-card-img{grid-column:2}
+
+.strat-card{
+  --card-glow: rgba(201,169,99,0.22);
+  position:relative;
+  background:linear-gradient(180deg,rgba(17,14,20,0.58) 0%,rgba(10,12,18,0.7) 100%);
+  border:1px solid rgba(201,169,99,0.2);
+  border-radius:18px;
+  box-shadow:0 20px 70px rgba(0,0,0,0.45);
+  overflow:hidden;
+  transition:transform 0.4s ease,border-color 0.4s ease,box-shadow 0.4s ease,background 0.4s ease;
+  display:flex;flex-direction:column;
+}
+.strat-card::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 16% 18%,var(--card-glow),transparent 45%),
+    radial-gradient(circle at 82% 8%,rgba(255,255,255,0.06),transparent 45%);
+  opacity:0.6;transition:opacity 0.4s ease;pointer-events:none;
+}
+.strat-card::after{
+  content:'';position:absolute;inset:-1px;border-radius:18px;
+  background:conic-gradient(
+    from 0deg,
+    rgba(201,169,99,0.45),
+    rgba(201,169,99,0) 25%,
+    rgba(201,169,99,0.45) 50%,
+    rgba(201,169,99,0) 75%,
+    rgba(201,169,99,0.45)
+  );
+  mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 1px));
+  opacity:0;transition:opacity 0.35s ease;pointer-events:none;
+  animation:stratOrbit 9s linear infinite;
+}
+.strat-card:hover{
+  transform:translateY(-8px);
+  border-color:rgba(201,169,99,0.5);
+  box-shadow:0 28px 80px rgba(0,0,0,0.55),0 0 40px rgba(201,169,99,0.18);
+  background:linear-gradient(180deg,rgba(22,16,26,0.7) 0%,rgba(8,10,14,0.82) 100%);
+}
+.strat-card:hover::before,.strat-card:hover::after{opacity:1}
+
+@keyframes stratOrbit{to{transform:rotate(360deg)}}
+
+.sc-gold{--card-glow:rgba(201,169,99,0.25)}
+.sc-blue{--card-glow:rgba(77,143,255,0.22)}
+.sc-green{--card-glow:rgba(34,197,94,0.18)}
+
+.sc-blue::after{
+  background:conic-gradient(
+    from 0deg,rgba(77,143,255,0.45),rgba(77,143,255,0) 25%,
+    rgba(77,143,255,0.45) 50%,rgba(77,143,255,0) 75%,rgba(77,143,255,0.45)
+  );
+}
+.sc-green::after{
+  background:conic-gradient(
+    from 0deg,rgba(34,197,94,0.4),rgba(34,197,94,0) 25%,
+    rgba(34,197,94,0.4) 50%,rgba(34,197,94,0) 75%,rgba(34,197,94,0.4)
+  );
+}
+
+/* inner content */
+.strat-inner{
+  position:relative;z-index:1;
+  padding:30px 26px 34px;
+  display:flex;flex-direction:column;gap:14px;height:100%;
+}
+.strat-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:7px 14px;
+  background:rgba(201,169,99,0.12);
+  border:1px solid rgba(201,169,99,0.4);
+  border-radius:999px;
+  color:#f6e7c5;font-family:'Be Vietnam Pro',sans-serif;
+  font-size:11px;letter-spacing:1.8px;font-weight:800;text-transform:uppercase;
+  box-shadow:0 8px 22px rgba(201,169,99,0.18);
+  width:fit-content;
+}
+.sc-blue .strat-badge{
+  background:rgba(77,143,255,0.1);border-color:rgba(77,143,255,0.4);
+  color:#a8c8ff;box-shadow:0 8px 22px rgba(77,143,255,0.15);
+}
+.sc-green .strat-badge{
+  background:rgba(34,197,94,0.1);border-color:rgba(34,197,94,0.4);
+  color:#86efac;box-shadow:0 8px 22px rgba(34,197,94,0.12);
+}
+
+.strat-num{
+  font-family:'Be Vietnam Pro',sans-serif;font-size:72px;font-weight:800;
+  color:rgba(201,169,99,0.06);position:absolute;top:10px;right:16px;line-height:1;
+  pointer-events:none;
+}
+.sc-blue .strat-num{color:rgba(77,143,255,0.06)}
+.sc-green .strat-num{color:rgba(34,197,94,0.06)}
+
+.strat-icon{font-size:28px;margin-bottom:2px}
+
+.strat-title{
+  font-family:'Be Vietnam Pro',sans-serif;
+  font-size:clamp(17px,2.2vw,22px);font-weight:800;
+  color:#ffffff;line-height:1.3;margin:0;
+}
+.strat-desc{
+  font-size:clamp(13px,1.7vw,14.5px);
+  color:rgba(255,255,255,0.6);line-height:1.85;margin:0;
+}
+.strat-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.strat-tag{
+  font-family:'Be Vietnam Pro',sans-serif;font-size:10px;
+  letter-spacing:.12em;padding:5px 12px;border:1px solid;font-weight:700;
+  border-radius:4px;
+}
+.st-gold{color:#C9A963;border-color:rgba(201,169,99,0.35);background:rgba(201,169,99,0.07)}
+.st-blue{color:var(--blue-l);border-color:rgba(77,143,255,0.35);background:rgba(26,107,255,0.07)}
+.st-green{color:var(--green);border-color:rgba(34,197,94,0.35);background:rgba(34,197,94,0.07)}
+
+.strat-result{
+  margin-top:auto;padding-top:14px;
+  border-top:1px solid rgba(255,255,255,0.07);
+  font-family:'Be Vietnam Pro',sans-serif;font-size:13.5px;
+  color:#C9A963;font-style:italic;font-weight:500;line-height:1.6;
+}
+.sc-blue .strat-result{color:var(--blue-l)}
+.sc-green .strat-result{color:var(--green)}
+
+/* MACRO */
+.macro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:2px;margin-top:44px}
+.macro-card{background:rgba(14,14,18,.9);padding:clamp(22px,4vw,32px) clamp(18px,3vw,28px);position:relative;overflow:hidden;transition:background .3s,border-color .3s;border:1px solid var(--border)}
+.macro-card:hover{background:rgba(18,18,24,.95);border-color:rgba(201,169,99,.25)}
+.mc-flag{font-size:36px;margin-bottom:12px}
+.mc-country{font-family:'Be Vietnam Pro',sans-serif;font-size:11px;letter-spacing:.2em;color:#d0c8b8;margin-bottom:4px;font-weight:700}
+.mc-currency{font-family:'Be Vietnam Pro',sans-serif;font-size:28px;font-weight:800;color:var(--blue-l);line-height:1;margin-bottom:10px}
+.mc-factors{display:grid;gap:7px;margin-bottom:12px}
+.mc-factor{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.mc-factor::before{content:'';width:4px;height:4px;border-radius:50%;background:var(--blue-l);flex-shrink:0}
+.mc-signal-wrap{display:flex;gap:6px;flex-wrap:wrap}
+.mc-signal{font-family:'Be Vietnam Pro',sans-serif;font-size:8px;letter-spacing:.12em;padding:4px 10px;border:1px solid;font-weight:700}
+
+/* BENEFITS */
+.benefits-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1px;background:var(--border)}
+.benefit{background:rgba(6,6,8,.92);padding:clamp(28px,5vw,42px) clamp(22px,4vw,36px);position:relative;transition:background .3s}
+.benefit:hover{background:rgba(201,169,99,.04)}
+.bn{font-family:'Be Vietnam Pro',sans-serif;font-size:62px;font-weight:800;color:rgba(201,169,99,.06);position:absolute;top:12px;right:18px;line-height:1}
+.bi{font-size:22px;margin-bottom:14px}
+.bt{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(15px,2vw,18px);font-weight:700;color:#f0ece0;margin-bottom:8px;line-height:1.35}
+.bd{font-size:clamp(12px,1.6vw,13px);color:var(--muted);line-height:1.85}
+.ba{margin-top:12px;padding-top:12px;border-top:1px solid var(--border);font-family:'Be Vietnam Pro',sans-serif;font-size:13px;color:var(--gold);font-weight:500}
+
+/* LIVE DASHBOARD */
+.dashboard{background:rgba(7,7,11,.92);border:1px solid var(--border);padding:clamp(20px,4vw,32px);margin-top:44px;position:relative;backdrop-filter:blur(4px)}
+.dashboard::before{content:'LIVE PREVIEW  SIMULATED';position:absolute;top:-10px;left:50%;transform:translateX(-50%);background:rgba(7,7,11,.95);padding:0 12px;font-family:'Be Vietnam Pro',sans-serif;font-size:8px;letter-spacing:.22em;color:var(--muted);font-weight:600}
+.db-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--border);flex-wrap:wrap;gap:8px}
+.db-title{font-family:'Be Vietnam Pro',sans-serif;font-size:12px;letter-spacing:.18em;color:var(--gold);font-weight:700}
+.db-live{display:flex;align-items:center;gap:6px;font-family:'Be Vietnam Pro',sans-serif;font-size:11px;letter-spacing:.14em;color:var(--green);font-weight:600}
+.db-dot{width:6px;height:6px;border-radius:50%;background:var(--green);animation:pulse 1.5s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.db-table{width:100%;border-collapse:collapse;font-size:clamp(13px,1.8vw,15px)}
+.db-table th{font-family:'Be Vietnam Pro',sans-serif;font-size:11px;letter-spacing:.12em;color:var(--muted);text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);font-weight:700}
+.db-table td{padding:11px 12px;border-bottom:1px solid rgba(255,255,255,.03);color:#d0c8b8;font-size:14px}
+.db-table tr:hover td{background:rgba(201,169,99,.03)}
+.up{color:var(--green)}
+.dn{color:var(--red)}
+.signal-buy{color:var(--green);font-family:'Be Vietnam Pro',sans-serif;font-size:11px;letter-spacing:.08em;font-weight:700}
+.signal-sell{color:var(--red);font-family:'Be Vietnam Pro',sans-serif;font-size:11px;letter-spacing:.08em;font-weight:700}
+.signal-watch{color:var(--blue-l);font-family:'Be Vietnam Pro',sans-serif;font-size:11px;letter-spacing:.08em;font-weight:700}
+
+/* QUOTE */
+.quote-wrap{padding:clamp(48px,7vw,80px) clamp(20px,5vw,60px);text-align:center;border-top:1px solid var(--border);position:relative;z-index:1}
+.quote-text{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(17px,3.5vw,34px);font-style:italic;font-weight:300;color:#f0ece0;max-width:720px;margin:0 auto;line-height:1.55}
+.quote-text em{color:var(--gold);font-style:normal;font-weight:800}
+
+/* PRICING */
+.price-wrap::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:min(600px,100vw);height:min(600px,100vw);background:radial-gradient(circle,rgba(26,107,255,.035) 0%,transparent 70%);pointer-events:none}
+.price-inner{max-width:740px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.price-box{background:rgba(14,14,18,.92);border:1px solid var(--border);padding:clamp(32px,6vw,56px) clamp(24px,5vw,52px);position:relative;margin-top:44px;backdrop-filter:blur(6px)}
+.price-box::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,var(--blue-l),var(--gold),var(--blue-l),transparent)}
+.price-lbl{font-family:'Be Vietnam Pro',sans-serif;font-size:14px;letter-spacing:.2em;color:var(--gold);margin-bottom:28px;display:flex;align-items:center;justify-content:center;gap:14px;font-weight:700}
+.price-lbl::before,.price-lbl::after{content:'';width:40px;height:1px;background:var(--gold);opacity:.4}
+.price-intro{font-size:clamp(12px,1.6vw,14px);color:var(--muted);line-height:1.9;margin-bottom:28px;text-align:left}
+.price-orig{font-family:'Be Vietnam Pro',sans-serif;font-size:17px;color:var(--muted);text-decoration:line-through;margin-bottom:6px}
+.price-main{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(56px,11vw,84px);font-weight:800;color:var(--gold);line-height:1;margin-bottom:6px}
+.price-main sup{font-size:clamp(18px,3.5vw,24px);vertical-align:super}
+.price-period{font-family:'Be Vietnam Pro',sans-serif;font-size:10px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;margin-bottom:14px;font-weight:600}
+.price-save{display:inline-block;background:rgba(26,107,255,.1);border:1px solid rgba(77,143,255,.25);color:var(--blue-l);padding:4px 16px;font-family:'Be Vietnam Pro',sans-serif;font-size:9px;letter-spacing:.14em;margin-bottom:26px;font-weight:700}
+.features{list-style:none;text-align:left;display:grid;gap:9px;margin-bottom:26px}
+.features li{display:flex;align-items:flex-start;gap:10px;font-size:clamp(12px,1.6vw,13.5px);color:#d0c8b8;opacity:.9;line-height:1.7}
+.features li::before{content:'\25C6';color:var(--gold);font-size:7px;margin-top:5px;flex-shrink:0}
+.slot-box{background:rgba(201,169,99,.05);border:1px solid rgba(201,169,99,.2);border-left:4px solid var(--gold);padding:clamp(14px,3vw,20px) clamp(16px,3vw,22px);text-align:left}
+.slot-title{font-family:'Be Vietnam Pro',sans-serif;font-size:9px;letter-spacing:.18em;color:#e57373;margin-bottom:7px;font-weight:700}
+.slot-body{font-size:clamp(12px,1.6vw,13px);color:var(--muted);line-height:1.85}
+
+/* PAYMENT */
+.pay-inner{max-width:640px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.wallet-box{background:rgba(14,14,18,.9);border:1px solid var(--border);padding:clamp(20px,4vw,32px) clamp(18px,4vw,34px);margin:30px 0;position:relative;backdrop-filter:blur(4px)}
+.wallet-box::before{content:'USDT  BEP20';position:absolute;top:-9px;left:50%;transform:translateX(-50%);background:rgba(14,14,18,.95);padding:0 12px;font-family:'Be Vietnam Pro',sans-serif;font-size:8px;letter-spacing:.24em;color:var(--gold);font-weight:700}
+.wallet-lbl{font-family:'Be Vietnam Pro',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--gold);margin-bottom:14px;font-weight:700;text-transform:uppercase}
+.wallet-addr{font-family:'Courier New',monospace;font-size:clamp(12px,2.2vw,15px);color:var(--gold-l);word-break:break-all;letter-spacing:.06em;line-height:1.8}
+.steps{list-style:none;counter-reset:st;text-align:left;margin-top:34px;display:grid;gap:18px}
+.steps li{counter-increment:st;display:flex;gap:14px;align-items:flex-start;font-size:clamp(12px,1.6vw,13.5px);color:var(--muted);line-height:1.85}
+.steps li::before{content:counter(st,decimal-leading-zero);font-family:'Be Vietnam Pro',sans-serif;font-size:26px;font-weight:800;color:var(--gold);opacity:.5;line-height:1;flex-shrink:0;width:28px}
+.steps li a{color:var(--blue-l);word-break:break-all}
+.steps li strong{color:#d0c8b8;font-weight:600}
+
+/* FOOTER */
+footer{padding:clamp(40px,6vw,60px) 20px;text-align:center;border-top:1px solid var(--border);background:rgba(6,6,8,.9);position:relative;z-index:1;backdrop-filter:blur(6px)}
+.ft-logo{width:clamp(48px,8vw,66px);height:clamp(48px,8vw,66px);object-fit:contain;margin-bottom:12px;filter:drop-shadow(0 0 14px rgba(201,169,99,.22))}
+.ft-name{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(12px,2.2vw,16px);letter-spacing:.24em;color:var(--gold);margin-bottom:5px;font-weight:800}
+.ft-fx{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(8px,1.4vw,10px);letter-spacing:.36em;color:var(--blue-l);margin-bottom:6px;opacity:.7;font-weight:600}
+.ft-tag{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(11px,1.6vw,13px);font-style:italic;color:var(--muted);margin-bottom:22px}
+.ft-line{width:1px;height:28px;background:var(--gold);opacity:.14;margin:0 auto 20px}
+.ft-copy{font-size:10px;color:rgba(110,100,88,.4);letter-spacing:.07em;line-height:1.9}
+.ft-back-home{display:inline-flex;align-items:center;gap:6px;margin-top:16px;color:var(--gold);font-family:'Be Vietnam Pro',sans-serif;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;opacity:.6;transition:opacity .2s}
+.ft-back-home:hover{opacity:1}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease;position:relative;z-index:1}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* GOLD SEP */
+.sep{display:flex;align-items:center;gap:14px;max-width:260px;margin:0 auto;padding:0 20px}
+.sep::before{content:'';flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold));opacity:.28}
+.sep::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent);opacity:.28}
+.sep span{color:var(--gold);font-size:10px}
+
+@media(max-width:640px){
+  .fx-header-right .fx-join span{display:none}
+  .db-table th:nth-child(5),.db-table td:nth-child(5),
+  .db-table th:nth-child(6),.db-table td:nth-child(6){display:none}
+}
+
+/* COPY BUTTON */
+.copy-wrap{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.copy-btn{
+  display:inline-flex;align-items:center;gap:7px;
+  background:rgba(201,169,99,.12);border:1px solid rgba(201,169,99,.4);
+  color:var(--gold);font-family:'Be Vietnam Pro',sans-serif;
+  font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  padding:9px 20px;cursor:pointer;transition:background .2s,border-color .2s,transform .2s;
+  margin-top:14px;
+}
+.copy-btn:hover{background:rgba(201,169,99,.22);border-color:var(--gold);transform:translateY(-1px)}
+.copy-btn.copied{background:rgba(34,197,94,.12);border-color:rgba(34,197,94,.5);color:var(--green)}
+.copy-btn svg{flex-shrink:0;transition:none}
+
+
+/* ══════════════════════════════
+   MOBILE RESPONSIVE
+══════════════════════════════ */
+@media (max-width: 768px) {
+
+  /* Ticker */
+  .ticker-item { font-size: 10px; gap: 10px; }
+  .ticker-track { gap: 32px; }
+
+  /* Hero */
+  .hero { padding: 60px 20px 50px; min-height: 100svh; }
+  .hero-brand { font-size: clamp(32px, 12vw, 54px); letter-spacing: .05em; }
+  .hero-fx { font-size: 10px; letter-spacing: .3em; }
+  .hero-service { font-size: clamp(36px, 14vw, 64px); }
+  .hero-sub { font-size: 14px; margin: 16px auto 28px; }
+  .hero-logo { width: 110px; height: 110px; }
+  .hero-tags { gap: 8px; }
+  .tag-pill { font-size: 8px; padding: 4px 10px; }
+  .hero-stats { gap: 20px; }
+  .stat-v { font-size: 32px; }
+  .stat-l { font-size: 8px; }
+  .badge { font-size: 8px; letter-spacing: .16em; padding: 5px 14px; }
+
+  /* Sections */
+  .section { padding: 44px 18px; }
+  .full { padding: 44px 18px; }
+  .sec-title { font-size: clamp(22px, 7vw, 34px); }
+  .sec-body { font-size: 14px; }
+  .sec-tag { font-size: 8.5px; }
+
+  /* Dashboard */
+  .dashboard { padding: 16px 12px; }
+  .db-table { font-size: 12px; }
+  .db-table th { font-size: 9px; padding: 7px 8px; letter-spacing: .08em; }
+  .db-table td { padding: 9px 8px; font-size: 12px; }
+  .db-title { font-size: 10px; letter-spacing: .12em; }
+  .db-live { font-size: 9px; }
+  .signal-buy, .signal-sell, .signal-watch { font-size: 9.5px; }
+  /* Hide TARGET column on mobile */
+  .db-table th:nth-child(6), .db-table td:nth-child(6) { display: none; }
+
+  /* Markets grid */
+  .markets-grid { grid-template-columns: 1fr; gap: 2px; margin-top: 28px; }
+  .market-col { padding: 20px 16px; }
+  .asset-name { font-size: 11.5px; }
+  .asset-signal { font-size: 9px; padding: 3px 8px; }
+  .asset-note { font-size: 12px; }
+
+  /* Strategy cards */
+  .strategy-grid { grid-template-columns: 1fr; gap: 16px; margin-top: 28px; }
+  .strat-card-img { grid-column: 1; height: auto; max-height: 420px; }
+  .strat-card-img img { object-fit: cover; max-height: 420px; }
+  .strat-inner { padding: 24px 20px 28px; gap: 12px; }
+  .strat-title { font-size: 18px; }
+  .strat-desc { font-size: 13px; }
+  .strat-num { font-size: 56px; top: 8px; right: 12px; }
+  .strat-badge { font-size: 10px; padding: 6px 12px; }
+  .strat-result { font-size: 13px; }
+  .strat-tag { font-size: 9px; padding: 4px 10px; }
+
+  /* Pricing */
+  .price-wrap { padding: 44px 18px; }
+  .price-box { padding: 28px 20px 32px; }
+  .price-main { font-size: clamp(52px, 18vw, 72px); }
+  .price-intro { font-size: 13px; }
+  .price-lbl { font-size: 12px; letter-spacing: .14em; }
+  .price-save { font-size: 8.5px; }
+  .features li { font-size: 13px; }
+  .slot-body { font-size: 12.5px; }
+
+  /* Payment */
+  .pay-wrap { padding: 44px 18px; }
+  .wallet-box { padding: 20px 16px; }
+  .wallet-addr { font-size: 11px; letter-spacing: .02em; }
+  .wallet-lbl { font-size: 10.5px; letter-spacing: .1em; }
+  .copy-btn { font-size: 10px; padding: 8px 16px; }
+  .steps li { font-size: 13px; gap: 10px; }
+  .steps li::before { font-size: 22px; width: 24px; }
+
+  /* Footer */
+  footer { padding: 36px 20px; }
+  .ft-name { font-size: 13px; }
+  .ft-tag { font-size: 12px; }
+  .ft-copy { font-size: 9.5px; }
+}
+
+@media (max-width: 480px) {
+  .hero-brand { font-size: clamp(28px, 10vw, 42px); }
+  .hero-service { font-size: clamp(30px, 12vw, 52px); }
+  .hero-stats { flex-direction: column; gap: 16px; align-items: center; }
+  .stat+.stat::before { display: none; }
+  .db-table th:nth-child(5), .db-table td:nth-child(5) { display: none; }
+  .wallet-addr { font-size: 10px; }
+  .price-main { font-size: 56px; }
+}
+
+</style>
+</head>
+<body>
+
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span class="ticker-item">XAU/USD <span class="tick-dn">▼ SELL</span></span>
+    <span class="ticker-item">SILVER <span class="tick-dn">▼ SELL</span></span>
+    <span class="ticker-item">CRUDE OIL <span class="tick-up">▲ BUY</span></span>
+    <span class="ticker-item">USD/JPY <span class="tick-up">▲ LONG</span></span>
+    <span class="ticker-item">USD/CAD <span class="tick-dn">▼ SHORT</span></span>
+    <span class="ticker-item">AUD/USD <span class="tick-dn">▼ SHORT</span></span>
+    <span class="ticker-item">NVIDIA <span class="tick-dn">▼ SHORT</span></span>
+    <span class="ticker-item">JPMORGAN <span class="tick-up">▲ LONG</span></span>
+    <span class="ticker-item">BLACKROSE CAPITAL MANAGEMENT</span>
+    <span class="ticker-item">XAU/USD <span class="tick-dn">▼ SELL</span></span>
+    <span class="ticker-item">SILVER <span class="tick-dn">▼ SELL</span></span>
+    <span class="ticker-item">CRUDE OIL <span class="tick-up">▲ BUY</span></span>
+    <span class="ticker-item">USD/JPY <span class="tick-up">▲ LONG</span></span>
+    <span class="ticker-item">USD/CAD <span class="tick-dn">▼ SHORT</span></span>
+    <span class="ticker-item">AUD/USD <span class="tick-dn">▼ SHORT</span></span>
+    <span class="ticker-item">NVIDIA <span class="tick-dn">▼ SHORT</span></span>
+    <span class="ticker-item">JPMORGAN <span class="tick-up">▲ LONG</span></span>
+    <span class="ticker-item">BLACKROSE CAPITAL MANAGEMENT</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-line-t"></div>
+
+  <div class="badge">BlackRose FX · Private Mentor Access</div>
+  <img class="hero-logo" src="images/logo_blackrose.png" alt="BlackRose">
+  <div class="hero-brand">BLACKROSE</div>
+  <div class="hero-fx">F O R E X &nbsp;&nbsp; · &nbsp;&nbsp; C O M M O D I T I E S &nbsp;&nbsp; · &nbsp;&nbsp; E Q U I T I E S</div>
+  <div class="hero-service">Mentor 1:1</div>
+  
+
+  <div class="hero-tags">
+    <span class="tag-pill tag-gold">XAU · SILVER · OIL</span>
+    <span class="tag-pill tag-blue">USD/JPY · USD/CAD · AUD/USD</span>
+    <span class="tag-pill tag-green">AI STOCKS · CREDIT STOCKS US</span>
+  </div>
+
+  <div class="divider"><span>◆</span></div>
+
+  <div class="hero-stats">
+    <div class="stat">
+      <div class="stat-v">8+</div>
+      <div class="stat-l">Năm Kinh Nghiệm<br>Thực Chiến</div>
+    </div>
+    <div class="stat">
+      <div class="stat-v">50</div>
+      <div class="stat-l">Video Cảnh Báo<br>Đỉnh BTC 126K$</div>
+    </div>
+    <div class="stat">
+      <div class="stat-v">3</div>
+      <div class="stat-l">Thị Trường<br>Đa Chiến Lược</div>
+    </div>
+  </div>
+
+  <div class="hero-line-b"></div>
+</div>
+
+
+<!-- CHIẾN LƯỢC -->
+<div class="section reveal">
+  <div class="sec-tag">Chiến Lược Giao Dịch</div>
+  <h2 class="sec-title">Ba hướng tiếp cận <em>thực chiến</em></h2>
+  <p class="sec-body">Mỗi chiến lược được xây dựng từ phân tích vĩ mô, kỹ thuật và dữ liệu nội bộ — không đoán mò, không theo trend đám đông.</p>
+  <div class="strategy-grid">
+
+    <!-- Card 01 -->
+    <div class="strat-card sc-gold">
+      <div class="strat-inner">
+        <div class="strat-num">01</div>
+        <span class="strat-badge">🥇 Hàng Hoá</span>
+        <div class="strat-title">Tín hiệu Hàng Hoá — Kim loại & Năng lượng</div>
+        <div class="strat-desc">Phân tích chuyên sâu XAU, Silver, Oil. Xác định đỉnh để bán khống và đáy để mua dài hạn. Bám sát USD index, lãi suất Fed và dữ liệu CPI để vào lệnh đúng thời điểm.</div>
+        <div class="strat-tags">
+          <span class="strat-tag st-gold">XAU/USD</span>
+          <span class="strat-tag st-gold">SILVER</span>
+          <span class="strat-tag st-gold">CRUDE OIL</span>
+        </div>
+        <div class="strat-result">→ Sell XAU 5,300$ → 4,500$ · Sell Silver 11x$ → 66$</div>
+      </div>
+    </div>
+
+    <!-- Card 02 -->
+    <div class="strat-card sc-blue">
+      <div class="strat-inner">
+        <div class="strat-num">02</div>
+        <span class="strat-badge">🏦 Cổ Phiếu Mỹ</span>
+        <div class="strat-title">Big Short & Big Long — Cổ phiếu Mỹ</div>
+        <div class="strat-desc">Săn các thương vụ bán khống cổ phiếu AI (NVDA, MSFT, META) khi định giá cao quá mức. Đồng thời tìm cơ hội big long cổ phiếu tín dụng (JPM, BAC) theo chu kỳ Fed và lãi suất.</div>
+        <div class="strat-tags">
+          <span class="strat-tag st-blue">AI STOCKS</span>
+          <span class="strat-tag st-blue">CREDIT BANKS</span>
+          <span class="strat-tag st-blue">S&P 500</span>
+        </div>
+        <div class="strat-result">→ Định vị trước sự kiện vĩ mô · Risk/Reward tối ưu</div>
+      </div>
+    </div>
+
+    <!-- Card 03 -->
+    <div class="strat-card sc-green">
+      <div class="strat-inner">
+        <div class="strat-num">03</div>
+        <span class="strat-badge">🌏 Ngoại Hối</span>
+        <div class="strat-title">Phân tích Vĩ mô — Tiền tệ Nhật · Canada · Úc</div>
+        <div class="strat-desc">Theo dõi BOJ, Bank of Canada, RBA để xác định xu hướng tiền tệ. Bán khống AUD/USD khi RBA dovish, long USD/JPY khi BOJ giữ chính sách lỏng, short USD/CAD khi dầu giảm.</div>
+        <div class="strat-tags">
+          <span class="strat-tag st-green">USD/JPY</span>
+          <span class="strat-tag st-green">USD/CAD</span>
+          <span class="strat-tag st-green">AUD/USD</span>
+        </div>
+        <div class="strat-result">→ Macro-driven · Vào lệnh trước thị trường 24-48h</div>
+      </div>
+    </div>
+
+    <!-- Card 04 - TikTok Image -->
+    <div class="strat-card sc-gold strat-card-img" style="padding:0;overflow:hidden;">
+      <img src="images/card_tiktok.jpg" alt="BlackRose TikTok" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:18px;">
+    </div>
+
+  </div>
+</div>
+
+<!-- QUOTE -->
+
+<!-- PRICING -->
+<div class="price-wrap">
+  <div class="price-inner">
+    <div class="reveal">
+      <div class="sec-tag center">Ưu Đãi Tri Ân Cộng Đồng</div>
+      <h2 class="sec-title center">Đầu tư cho hành trình <em>thay đổi</em><br>của anh em</h2>
+    </div>
+    <div class="price-box reveal">
+      <div class="price-lbl">Mentor 1:1 FX Private · 12 Tháng</div>
+      <p class="price-intro">Bình thường anh em sẽ phải bỏ ra 1,999$ để trả phí dịch vụ. Nhưng ở thời điểm nhạy cảm này, BlackRose hiểu được áp lực và khó khăn mà anh em đang trải qua.<br><br>Vì vậy, BlackRose quyết định tri ân cộng đồng bằng cách mở khóa Mentor 1:1 gần như miễn phí. Anh em chỉ cần 599$ cho 12 tháng để thể hiện sự nghiêm túc và cam kết với chính hành trình đầu tư của mình.</p>
+      <div class="price-orig">Giá thông thường: $1,999</div>
+      <div class="price-main"><sup>$</sup>599</div>
+      <div class="price-period">Trọn 12 tháng đồng hành</div>
+      <div class="price-save">TIẾT KIỆM $1,400 — GIẢM 70%</div>
+      <ul class="features">
+        <li>Tín hiệu XAU · Silver · Oil hàng ngày — Entry, SL, TP cụ thể</li>
+        <li>Thương vụ Big Short & Big Long cổ phiếu AI và tín dụng Mỹ</li>
+        <li>Phân tích vĩ mô Nhật · Canada · Úc — tín hiệu FX chính xác</li>
+        
+        <li>Case study thực tế từ member — tiết kiệm chi phí bài học cho anh em</li>
+        <li>Hỗ trợ 24/7 · Cập nhật thị trường real-time</li>
+      </ul>
+      <div class="slot-box">
+        <div class="slot-title">⚠ CHỈ MỞ 50 SLOT DUY NHẤT</div>
+        <div class="slot-body">Mỗi member được kèm sát 1:1 — theo dõi trực tiếp — hỗ trợ 24/24. Đây không phải chương trình đại trà. Số slot có hạn, anh em đăng ký sớm để được ưu tiên.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAYMENT -->
+<div class="pay-wrap">
+  <div class="pay-inner reveal">
+    <div class="sec-tag center">Thanh Toán & Kích Hoạt</div>
+    <h2 class="sec-title center">Chỉ <em>3 bước</em> để bắt đầu</h2>
+    <div class="wallet-box">
+      <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:16px">
+        <img src="images/logo_blackrose.png" alt="BlackRose" style="width:44px;height:44px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(201,169,99,.35))">
+        <div class="wallet-lbl" style="margin-bottom:0">ĐỊA CHỈ VÍ NHẬN USDT · MẠNG BEP20 (BSC)</div>
+      </div>
+      <div class="wallet-addr" id="wallet-addr">0x79122b13b1478f045ddf80c93a41493ee5b7365a</div>
+      <button class="copy-btn" id="copy-btn" onclick="copyWallet()">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+        <span id="copy-text">SAO CHÉP ĐỊA CHỈ VÍ</span>
+      </button>
+    </div>
+    <ol class="steps">
+      <li><div><strong>Chuyển $599 USDT (BEP20)</strong> vào địa chỉ ví phía trên. Đảm bảo chọn đúng mạng BEP20 (BSC) để tránh mất tiền.</div></li>
+      <li><div><strong>Chụp lại màn hình giao dịch</strong> xác nhận từ ví / sàn — bao gồm mã tx hash và số tiền chuyển.</div></li>
+      <li><div><strong>Liên hệ Fanpage BlackRose</strong> để xác nhận thành viên và nhận quyền truy cập ngay:<br><a href="https://www.facebook.com/profile.php?id=61573822203710" target="_blank">facebook.com/BlackRose.Capital</a></div></li>
+    </ol>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <img class="ft-logo" src="images/logo_blackrose.png" alt="BlackRose">
+  <div class="ft-name">B L A C K R O S E</div>
+  <div class="ft-fx">F X &nbsp; · &nbsp; C A P I T A L &nbsp; M A N A G E M E N T</div>
+  <div class="ft-tag">Est. 2026 · Forex · Commodities · Equities · Private Advisory</div>
+  <div class="ft-line"></div>
+  <div class="ft-copy">© 2026 BlackRose</div>
+</footer>
+
+<script>
+const io = new IntersectionObserver(entries => {
+  entries.forEach((e,i) => {
+    if(e.isIntersecting){setTimeout(()=>e.target.classList.add('visible'),i*55);io.unobserve(e.target)}
+  });
+},{threshold:.07});
+document.querySelectorAll('.reveal').forEach(r=>io.observe(r));
+</script>
+
+<script>
+function copyWallet() {
+  var addr = document.getElementById('wallet-addr').innerText;
+  navigator.clipboard.writeText(addr).then(function() {
+    var btn = document.getElementById('copy-btn');
+    var txt = document.getElementById('copy-text');
+    btn.classList.add('copied');
+    txt.textContent = 'ĐÃ SAO CHÉP ✓';
+    setTimeout(function() {
+      btn.classList.remove('copied');
+      txt.textContent = 'SAO CHÉP ĐỊA CHỈ VÍ';
+    }, 2500);
+  });
+}
+</script>
+
+</body>
+</html>

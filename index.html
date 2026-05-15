@@ -1,0 +1,1595 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary Meta Tags -->
+    <title>Black Rose - Accelerate Your Edge in the Markets</title>
+    <meta name="title" content="Black Rose - Accelerate Your Edge in the Markets">
+    <meta name="description" content="Master the art of futures and crypto trading with expert strategies, real-time insights, and a community of elite traders">
+    <meta name="keywords" content="futures trading, crypto trading, trading signals, trading community, NQ futures, ES futures, trading mentorship, algorithmic trading, Black Rose Trading">
+    <meta name="author" content="Black Rose Trading">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <link rel="canonical" href="https://bucolic-marshmallow-342e75.netlify.app/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bucolic-marshmallow-342e75.netlify.app/">
+    <meta property="og:title" content="Black Rose - Accelerate Your Edge in the Markets">
+    <meta property="og:description" content="Master the art of futures and crypto trading with expert strategies, real-time insights, and a community of elite traders">
+    <meta property="og:image" content="https://bucolic-marshmallow-342e75.netlify.app/images/logo_blackrose.png">
+    <meta property="og:site_name" content="Black Rose Trading">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://bucolic-marshmallow-342e75.netlify.app/">
+    <meta property="twitter:title" content="Black Rose - Accelerate Your Edge in the Markets">
+    <meta property="twitter:description" content="Master the art of futures and crypto trading with expert strategies, real-time insights, and a community of elite traders">
+    <meta property="twitter:image" content="https://bucolic-marshmallow-342e75.netlify.app/images/logo_blackrose.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="images/logo_blackrose.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/logo_blackrose.png">
+    <link rel="apple-touch-icon" href="images/logo_blackrose.png">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GT3WGHGLFJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-GT3WGHGLFJ');
+    </script>
+
+    <link rel="stylesheet" href="css/style.css?v=253">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* BACKGROUND IMAGE */
+        body {
+            background-image: url('images/background.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        /* Dark overlay to reduce brightness */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* INLINE SCROLL ANIMATIONS - Override everything */
+
+        /* Hidden state */
+        .scroll-animate {
+            opacity: 0 !important;
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1) !important;
+        }
+
+        /* Fade up animation */
+        .scroll-animate.animate-fade-up {
+            transform: translateY(80px) !important;
+        }
+
+        /* Scale animation */
+        .scroll-animate.animate-scale {
+            transform: scale(0.8) !important;
+        }
+
+        /* Fade left animation */
+        .scroll-animate.animate-fade-left {
+            transform: translateX(-80px) !important;
+        }
+
+        /* Revealed state - show everything */
+        .scroll-animate.revealed {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+        }
+
+        /* Revealed scale */
+        .scroll-animate.animate-scale.revealed {
+            transform: scale(1) !important;
+        }
+
+        /* Revealed fade left */
+        .scroll-animate.animate-fade-left.revealed {
+            transform: translateX(0) !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- BLACK ROSE Background Logo -->
+    <div class="blackrose-logo-container" id="blackrose-logo">
+        <img src="images/logo_blackrose.png?v=2" alt="Black Rose" class="blackrose-logo-image">
+    </div>
+
+    <!-- Fixed Header Navigation -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="nav-logo">
+                    <a href="#home" class="logo-link">
+                        <img src="images/logo_blackrose.png?v=2" alt="Black Rose" class="logo-image">
+                    </a>
+                </div>
+
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#features" class="nav-link" data-i18n="nav.features">FEATURES</a></li>
+                    <!-- <li><a href="#team" class="nav-link" data-i18n="nav.teams">TEAMS</a></li> -->
+                    <li><a href="#testimonials" class="nav-link" data-i18n="nav.testimonials">TESTIMONIALS</a></li>
+                    <li><a href="#pricing" class="nav-link" data-i18n="nav.pricing">PRICING</a></li>
+                    <li><a href="#partners" class="nav-link" data-i18n="nav.partners">PARTNERS</a></li>
+                    <li><a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a></li>
+                    <li><a href="blog.html" class="nav-link">BLOG</a></li>
+
+                    <!-- Mobile Menu CTA -->
+                    <li class="mobile-menu-cta">
+                        <a href="https://t.me/black_rosetrading" target="_blank" class="btn-mobile-join">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.67-.52.36-.99.53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.37-.49 1.03-.74 4.04-1.76 6.74-2.92 8.09-3.49 3.85-1.61 4.65-1.89 5.17-1.9.11 0 .37.03.54.17.14.12.18.28.2.44.02.09.04.33.02.51z"/>
+                            </svg>
+                            JOIN BLACK ROSE
+                        </a>
+                    </li>
+
+                    <!-- Mobile Menu Rating -->
+                    <li class="mobile-menu-rating">
+                        <svg class="trustpilot-icon" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#C9A963"/>
+                        </svg>
+                        <span>5/5 ★ 52+ Reviews</span>
+                    </li>
+                </ul>
+
+                <div class="nav-right">
+                    <div class="nav-actions">
+                        <a href="https://t.me/black_rosetrading" target="_blank" class="btn btn-discord">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.67-.52.36-.99.53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.37-.49 1.03-.74 4.04-1.76 6.74-2.92 8.09-3.49 3.85-1.61 4.65-1.89 5.17-1.9.11 0 .37.03.54.17.14.12.18.28.2.44.02.09.04.33.02.51z"/>
+                            </svg>
+                            <span data-i18n="nav.join">JOIN BLACK ROSE</span>
+                        </a>
+                    </div>
+
+                    <!-- Language Selector -->
+                    <div class="language-selector">
+                        <button class="language-btn" id="language-btn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <line x1="2" y1="12" x2="22" y2="12"/>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                            </svg>
+                            <span id="current-lang">EN</span>
+                        </button>
+                        <div class="language-dropdown" id="language-dropdown">
+                            <button class="language-option" data-lang="en">
+                                <span class="flag">🇬🇧</span>
+                                <span>English</span>
+                            </button>
+                            <button class="language-option" data-lang="vi">
+                                <span class="flag">🇻🇳</span>
+                                <span>Tiếng Việt</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Hamburger Menu Button -->
+                    <div class="hamburger" id="nav-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Partner Ticker -->
+    <div class="partner-ticker">
+        <div class="ticker-track">
+            <div class="ticker-content">
+                <span class="ticker-item">
+                    <img src="images/binance.svg" alt="Binance">
+                    <a href="https://accounts.binance.com/register" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/bitget.svg" alt="Bitget">
+                    <a href="https://partner.bitget.com/bg/71DEMU" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/bybit.svg" alt="Bybit">
+                    <a href="https://www.bybit.com/en/sign-up" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/okx.PNG" alt="OKX">
+                    <a href="https://www.okx.com/join" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/binance.svg" alt="Binance">
+                    <a href="https://accounts.binance.com/register" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/bitget.svg" alt="Bitget">
+                    <a href="https://partner.bitget.com/bg/71DEMU" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/bybit.svg" alt="Bybit">
+                    <a href="https://www.bybit.com/en/sign-up" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/okx.PNG" alt="OKX">
+                    <a href="https://www.okx.com/join" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/binance.svg" alt="Binance">
+                    <a href="https://accounts.binance.com/register" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/bitget.svg" alt="Bitget">
+                    <a href="https://partner.bitget.com/bg/71DEMU" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/bybit.svg" alt="Bybit">
+                    <a href="https://www.bybit.com/en/sign-up" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/okx.PNG" alt="OKX">
+                    <a href="https://www.okx.com/join" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/binance.svg" alt="Binance">
+                    <a href="https://accounts.binance.com/register" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/bitget.svg" alt="Bitget">
+                    <a href="https://partner.bitget.com/bg/71DEMU" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/bybit.svg" alt="Bybit">
+                    <a href="https://www.bybit.com/en/sign-up" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/okx.PNG" alt="OKX">
+                    <a href="https://www.okx.com/join" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Accelerate Your<br>
+                    <span id="rotating-text">Precision</span><span class="typing-cursor">|</span> in the Markets
+                </h1>
+                <p class="hero-description">
+                    Master the art of <span class="highlight-green">[futures]</span> and <span class="highlight-green">[crypto]</span> trading with expert<br>
+                    strategies, real-time insights, and a community of elite traders.
+                </p>
+                <div class="hero-actions">
+                    <a href="https://t.me/black_rosetrading" target="_blank" class="btn btn-primary btn-lg" data-i18n="hero.join">JOIN NOW</a>
+                    <div class="trustpilot-badge">
+                        <svg class="trustpilot-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#C9A963"/>
+                        </svg>
+                        <span class="rating-text" data-i18n="hero.rating">5/5 ★ 52+ Reviews</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lab Products Section -->
+    <section class="lab-section" id="lab">
+        <div class="container">
+            <div class="lab-header">
+                <p class="lab-label" data-i18n="lab.label">{ WHAT'S INSIDE  }</p>
+                <h2 class="lab-title" data-i18n="lab.title">Inside the BlackRose Trading Lab</h2>
+                <p class="lab-subtitle" data-i18n="lab.subtitle" data-i18n-html>Framework – Execution – Risk Management.<br>No hype. No noise.<br>Just a proven trading methodology.</p>
+            </div>
+
+            <div class="lab-grid">
+                <!-- Card 1 -->
+                <div class="lab-card category-one">
+                    <div class="lab-card-inner">
+                        <span class="lab-badge" data-i18n="lab.category1.badge">CATEGORY 1</span>
+                        <h3 class="lab-card-title" data-i18n="lab.category1.title">Methodology</h3>
+                        <p class="lab-card-tagline" data-i18n="lab.category1.tagline">Complete Breakdown of My Personal Trading Strategy</p>
+                        <p class="lab-card-description" data-i18n="lab.category1.description">The full methodology, step-by-step. This is the core framework I personally use in my own trading, based on years of market research and real-world application.</p>
+                        <ul class="lab-card-list">
+                            <li data-i18n="lab.category1.item1">60+ in-depth educational video lessons teaching the full methodology step-by-step</li>
+                            <li data-i18n="lab.category1.item2">A 60+ page strategy playbook outlining the concepts and structure behind the framework I developed</li>
+                            <li data-i18n="lab.category1.item3">Historical market examples illustrating how the methodology can be applied in an educational context</li>
+                            <li data-i18n="lab.category1.item4">A structured framework for analysing and interpreting market behaviour</li>
+                        </ul>
+                        <a href="#pricing" class="lab-card-button">
+                            <span class="lab-lock-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17 8h-1V6a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2Zm-3 0h-4V6a2 2 0 1 1 4 0Zm-2 5a1.5 1.5 0 1 1 1.5-1.5A1.5 1.5 0 0 1 12 13Zm1 3h-2v-2h2Z"/>
+                                </svg>
+                            </span>
+                            <span data-i18n="lab.button">ENROLL NOW</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="lab-card category-two">
+                    <div class="lab-card-inner">
+                        <span class="lab-badge" data-i18n="lab.category2.badge">CATEGORY 2</span>
+                        <h3 class="lab-card-title" data-i18n="lab.category2.title">Indicators & Models</h3>
+                        <p class="lab-card-tagline" data-i18n="lab.category2.tagline">Indicators Built Around the Framework</p>
+                        <p class="lab-card-description" data-i18n="lab.category2.description">Nine advanced indicators I designed to support and complement the strategy taught in Category 1.</p>
+                        <ul class="lab-card-list">
+                            <li data-i18n="lab.category2.item1">9 indicator concepts built around the core analytical framework</li>
+                            <li data-i18n="lab.category2.item2">3 lower-timeframe models demonstrating how short-term market structure can be studied</li>
+                            <li data-i18n="lab.category2.item3">3 higher-timeframe models showing how broader market themes are analysed</li>
+                            <li data-i18n="lab.category2.item4">3 intra-month structural models used to explore intermediate market patterns</li>
+                            <li data-i18n="lab.category2.item5">All indicators and models are designed to complement the educational methodology I teach</li>
+                        </ul>
+                        <a href="#pricing" class="lab-card-button">
+                            <span class="lab-lock-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17 8h-1V6a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2Zm-3 0h-4V6a2 2 0 1 1 4 0Zm-2 5a1.5 1.5 0 1 1 1.5-1.5A1.5 1.5 0 0 1 12 13Zm1 3h-2v-2h2Z"/>
+                                </svg>
+                            </span>
+                            <span data-i18n="lab.button">ENROLL NOW</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="lab-card category-three">
+                    <div class="lab-card-inner">
+                        <span class="lab-badge" data-i18n="lab.category3.badge">CATEGORY 3</span>
+                        <h3 class="lab-card-title" data-i18n="lab.category3.title">Educational Support</h3>
+                        <p class="lab-card-tagline" data-i18n="lab.category3.tagline">Private Educational Guidance</p>
+                        <p class="lab-card-description" data-i18n="lab.category3.description">Direct access to personalized educational sessions focused on deepening your understanding of the methodology. Strictly educational—no personalized financial advice or signals.</p>
+                        <ul class="lab-card-list">
+                            <li data-i18n="lab.category3.item1">One 1-hour educational deep-dive session with me</li>
+                            <li data-i18n="lab.category3.item2">Three 1-hour educational immersion sessions</li>
+                            <li data-i18n="lab.category3.item3">Focus on strengthening understanding of the concepts and the analytical framework</li>
+                            <li data-i18n="lab.category3.item4">Strictly educational — no personalised financial advice, trading guidance, or recommendations</li>
+                            <li data-i18n="lab.category3.item5">Learn to think independently and develop your own analytical reasoning</li>
+                        </ul>
+                        <a href="#pricing" class="lab-card-button">
+                            <span class="lab-lock-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17 8h-1V6a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2Zm-3 0h-4V6a2 2 0 1 1 4 0Zm-2 5a1.5 1.5 0 1 1 1.5-1.5A1.5 1.5 0 0 1 12 13Zm1 3h-2v-2h2Z"/>
+                                </svg>
+                            </span>
+                            <span data-i18n="lab.button">ENROLL NOW</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 4 - BlackRose FX Mentor -->
+                <div class="lab-card category-four">
+                    <div class="lab-card-inner">
+                        <span class="lab-badge" data-i18n="lab.fx.badge">BLACKROSE FX</span>
+                        <h3 class="lab-card-title" data-i18n="lab.fx.title">Mentor 1:1 Private Access</h3>
+                        <p class="lab-card-tagline" data-i18n="lab.fx.tagline">Exclusive Private Mentorship for Forex & Futures</p>
+                        <p class="lab-card-description" data-i18n="lab.fx.description">A premium 1-on-1 mentorship program designed for serious traders seeking direct, private access to elite-level forex education and personalised guidance.</p>
+                        <ul class="lab-card-list">
+                            <li data-i18n="lab.fx.item1">Private 1:1 mentorship sessions tailored to your trading level</li>
+                            <li data-i18n="lab.fx.item2">Deep-dive into forex & futures market structure and execution</li>
+                            <li data-i18n="lab.fx.item3">Personalised feedback on your trades and analytical process</li>
+                            <li data-i18n="lab.fx.item4">Direct access to exclusive BlackRose FX content and frameworks</li>
+                            <li data-i18n="lab.fx.item5">Limited spots</li>
+                        </ul>
+                        <a href="blackrose-fx-mentor.html" class="lab-card-button lab-card-button--active">
+                            <span class="lab-lock-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M13 3L4 14h7l-2 7 9-11h-7l2-7z"/>
+                                </svg>
+                            </span>
+                            <span data-i18n="lab.fx.button">EXPLORE NOW</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Partners Section -->
+    <section class="partners-section" id="partners">
+        <div class="container">
+            <h3 class="partners-title" data-i18n="partners.title">< OUR TRUSTED PARTNERS ></h3>
+            <div class="partners-logos">
+                <div class="partner-logo">
+                    <img src="images/binance.svg" alt="Binance" class="partner-img partner-binance">
+                </div>
+                <div class="partner-logo">
+                    <a href="https://partner.bitget.com/bg/71DEMU" target="_blank" rel="noopener">
+                        <img src="images/bitget.svg" alt="Bitget" class="partner-img partner-bitget">
+                    </a>
+                </div>
+                <div class="partner-logo">
+                    <img src="images/bybit.svg" alt="Bybit" class="partner-img partner-bybit">
+                </div>
+                <div class="partner-logo">
+                    <img src="images/okx.PNG" alt="OKX" class="partner-img partner-okx">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Test Tweak Trade Section -->
+    <section class="test-trade-section">
+        <div class="container">
+            <div class="test-trade-content">
+                <div class="test-trade-left">
+                    <h2 class="test-trade-title" data-i18n="test.title" data-i18n-html>
+                        Test. Tweak. <span class="highlight-green">Trade.</span>
+                    </h2>
+                    <p class="test-trade-subtitle" data-i18n="test.subtitle">
+                        Build Your profitable strategies with zero guesswork at - BLACK ROSE
+                    </p>
+                    <div class="test-trade-indicator">[ >_ ]</div>
+                    <p class="test-trade-description" data-i18n="test.description" data-i18n-html>
+                        Built by seasoned traders and market strategists, <strong>BLACK ROSE</strong> is a high-performance ecosystem for <a href="#" class="link-futures">futures</a> and <a href="#" class="link-crypto">crypto</a> traders. We deliver elite-level mentorship, real-time trade execution, and tactical market insight, engineered for those who treat trading like a craft, not a gamble.
+                    </p>
+                </div>
+                <div class="test-trade-right">
+                    <div class="discord-mockup">
+                        <a href="https://t.me/black_rosetrading" target="_blank">
+                            <img src="images/group_telegram.png?v=2" alt="BLACK ROSE Trading Community" class="discord-image">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="features-header">
+                <p class="features-label" data-i18n="features.label">{ OUR FEATURES }</p>
+                <h2 class="features-title" data-i18n="features.title" data-i18n-html>The Black Rose Advantages.<br>Unlocked.</h2>
+                <div class="features-subtitle">
+                    <span class="code-brackets">&lt;/&gt;</span>
+                    <p data-i18n="features.subtitle" data-i18n-html>Discover the array of features and benefits that<br>come with joining Black Rose.</p>
+                </div>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature Card 1 -->
+                <div class="feature-card">
+                    <div class="feature-mockup">
+                        <img src="images/card-1.png" alt="Support & Futures Signals" class="feature-image">
+                    </div>
+                    <div class="feature-content">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z"/>
+                                <path d="M2 17L12 22L22 17"/>
+                                <path d="M2 12L12 17L22 12"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title" data-i18n="feature.live.title">Support & Futures Signals</h3>
+                        <p class="feature-description" data-i18n="feature.live.description">24/7 support team and real-time futures trading signals. Get instant alerts on high-probability setups, entry/exit points, and risk management guidance from our expert analysts.</p>
+                    </div>
+                </div>
+
+                <!-- Feature Card 2 -->
+                <div class="feature-card">
+                    <div class="feature-mockup">
+                        <img src="images/card-2.png" alt="Bot Group Monitoring" class="feature-image">
+                    </div>
+                    <div class="feature-content">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="1" x2="12" y2="23"/>
+                                <path d="M17 5H9.5C7.01 5 5 7.01 5 9.5S7.01 14 9.5 14H14.5C16.99 14 19 16.01 19 18.5S16.99 23 14.5 23H6"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title" data-i18n="feature.analysis.title">Bot Group Monitoring</h3>
+                        <p class="feature-description" data-i18n="feature.analysis.description">Automated bot monitoring for group activities and market opportunities. Receive real-time notifications about important market movements, community insights, and trading opportunities.</p>
+                    </div>
+                </div>
+
+                <!-- Feature Card 3 -->
+                <div class="feature-card">
+                    <div class="feature-mockup">
+                        <img src="images/card-3.png" alt="1-on-1 Mentorship" class="feature-image">
+                    </div>
+                    <div class="feature-content">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21V19C22.9993 18.1137 22.7044 17.2528 22.1614 16.5523C21.6184 15.8519 20.8581 15.3516 20 15.13"/>
+                                <path d="M16 3.13C16.8604 3.35031 17.623 3.85071 18.1676 4.55232C18.7122 5.25392 19.0078 6.11683 19.0078 7.005C19.0078 7.89318 18.7122 8.75608 18.1676 9.45769C17.623 10.1593 16.8604 10.6597 16 10.88"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title" data-i18n="feature.community.title">1-on-1 Mentorship</h3>
+                        <p class="feature-description" data-i18n="feature.community.description">Personalized one-on-one mentorship with experienced traders. Get tailored guidance, review your trades, develop your strategy, and accelerate your growth with direct expert support.</p>
+                    </div>
+                </div>
+
+                <!-- Feature Card 4 -->
+                <div class="feature-card">
+                    <div class="feature-mockup">
+                        <img src="images/card-4.png" alt="Courses, Resources & Videos" class="feature-image">
+                    </div>
+                    <div class="feature-content">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6C5.46957 2 4.96086 2.21071 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V8L14 2Z"/>
+                                <polyline points="14 2 14 8 20 8"/>
+                                <line x1="16" y1="13" x2="8" y2="13"/>
+                                <line x1="16" y1="17" x2="8" y2="17"/>
+                                <polyline points="10 9 9 9 8 9"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title" data-i18n="feature.resources.title">Courses, Resources & Videos</h3>
+                        <p class="feature-description" data-i18n="feature.resources.description">Comprehensive learning materials including structured courses, trading resources, and video tutorials. Access our complete library of educational content to master trading from basics to advanced strategies.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- High Performance Ecosystem -->
+            <div class="ecosystem-section">
+                <div class="ecosystem-header">
+                    <p class="ecosystem-label" data-i18n="ecosystem.label">{ INCLUDED WITH YOUR MEMBERSHIP }</p>
+                    <h3 class="ecosystem-title" data-i18n="ecosystem.title">High Performance Ecosystem</h3>
+                    <p class="ecosystem-subtitle" data-i18n="ecosystem.subtitle">Elite tools, live mentorship, and real trading edge, all in one place.</p>
+                </div>
+
+                <div class="ecosystem-grid">
+                    <!-- Ecosystem Item 1 -->
+                    <div class="ecosystem-item">
+                        <div class="ecosystem-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h4 class="ecosystem-item-title" data-i18n="ecosystem.item1.title">Daily Live Trading Streams</h4>
+                        <p class="ecosystem-item-description" data-i18n="ecosystem.item1.description">Watch pros trade live and explain their decisions in real-time.</p>
+                    </div>
+
+                    <!-- Ecosystem Item 2 -->
+                    <div class="ecosystem-item">
+                        <div class="ecosystem-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                            </svg>
+                        </div>
+                        <h4 class="ecosystem-item-title" data-i18n="ecosystem.item2.title">Daily Market Analysis</h4>
+                        <p class="ecosystem-item-description" data-i18n="ecosystem.item2.description">Get clear, daily breakdowns of market moves and trade setups.</p>
+                    </div>
+
+                    <!-- Ecosystem Item 3 -->
+                    <div class="ecosystem-item">
+                        <div class="ecosystem-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="7" width="20" height="15" rx="2"/>
+                                <polyline points="17 2 12 7 7 2"/>
+                            </svg>
+                        </div>
+                        <h4 class="ecosystem-item-title" data-i18n="ecosystem.item3.title">On-Demand Course Library</h4>
+                        <p class="ecosystem-item-description" data-i18n="ecosystem.item3.description">Learn at your own pace with structured video lessons.</p>
+                    </div>
+
+                    <!-- Ecosystem Item 4 -->
+                    <div class="ecosystem-item">
+                        <div class="ecosystem-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6C5.46957 2 4.96086 2.21071 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V8L14 2Z"/>
+                                <polyline points="14 2 14 8 20 8"/>
+                            </svg>
+                        </div>
+                        <h4 class="ecosystem-item-title" data-i18n="ecosystem.item4.title">Downloadable Trading Templates</h4>
+                        <p class="ecosystem-item-description" data-i18n="ecosystem.item4.description">Get access to our proprietary trading templates, including trade journals, spreadsheets.</p>
+                    </div>
+
+                    <!-- Ecosystem Item 5 -->
+                    <div class="ecosystem-item">
+                        <div class="ecosystem-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="7" height="7"/>
+                                <rect x="14" y="3" width="7" height="7"/>
+                                <rect x="14" y="14" width="7" height="7"/>
+                                <rect x="3" y="14" width="7" height="7"/>
+                            </svg>
+                        </div>
+                        <h4 class="ecosystem-item-title" data-i18n="ecosystem.item5.title">Weekly Strategy Breakdowns</h4>
+                        <p class="ecosystem-item-description" data-i18n="ecosystem.item5.description">Explore key strategies with examples and execution tips.</p>
+                    </div>
+
+                    <!-- Ecosystem Item 6 -->
+                    <div class="ecosystem-item">
+                        <div class="ecosystem-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15C21 15.5304 20.7893 16.0391 20.4142 16.4142C20.0391 16.7893 19.5304 17 19 17H7L3 21V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H19C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V15Z"/>
+                            </svg>
+                        </div>
+                        <h4 class="ecosystem-item-title" data-i18n="ecosystem.item6.title">24/7 Discord Access</h4>
+                        <p class="ecosystem-item-description" data-i18n="ecosystem.item6.description">Chat with traders, ask questions, and get live feedback.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <!-- Pricing Header -->
+            <div class="pricing-header">
+                <p class="pricing-label" data-i18n="pricing.label">{ PRICING }</p>
+                <h2 class="pricing-title" data-i18n="pricing.header.title">Discover Our Payment Plans</h2>
+                <p class="pricing-subtitle" data-i18n="pricing.header.subtitle">Choose from our flexible subscription pricing plans tailored to your needs, ensuring cost-effective access to our community.</p>
+            </div>
+
+            <!-- Pricing Tabs -->
+            <div class="pricing-tabs">
+                <button class="pricing-tab active" data-tab="futures" data-i18n="pricing.tab.futures">$Futures</button>
+                <button class="pricing-tab" data-tab="forex" data-i18n="pricing.tab.forex">$Forex</button>
+                <button class="pricing-tab pricing-tab-full" data-tab="full">
+                    <span class="tab-icon">⚡</span> <span data-i18n="pricing.tab.full">$Full Membership</span>
+                </button>
+            </div>
+
+            <!-- Pricing Cards -->
+            <div class="pricing-grid">
+                <!-- Monthly Plan -->
+                <div class="pricing-card">
+                    <div class="pricing-card-header">
+                        <div class="pricing-icon">
+                            <svg width="48" height="48" viewBox="0 0 500 500" fill="none">
+                                <!-- 3D Box outline -->
+                                <path class="icon-3d-outline" d="M 135,175 L 135,260 C 135,265 138,268 142,270 L 240,325 C 245,328 255,328 260,325 L 358,270 C 362,268 365,265 365,260 L 365,175 L 260,115 C 255,112 245,112 240,115 L 135,175 Z" stroke="#C9A963" stroke-width="12" fill="none"/>
+                                <!-- Top to center line -->
+                                <path class="icon-3d-line line-1" d="M 135,175 L 250,235" stroke="#C9A963" stroke-width="12"/>
+                                <!-- Center vertical line -->
+                                <path class="icon-3d-line line-2" d="M 250,235 L 250,330" stroke="#C9A963" stroke-width="12"/>
+                                <!-- Top to right line -->
+                                <path class="icon-3d-line line-3" d="M 365,175 L 250,235" stroke="#C9A963" stroke-width="12"/>
+
+                                <!-- Outer box -->
+                                <path class="icon-3d-outer" d="M 365,340 L 365,225 M 135,225 L 250,285 M 250,285 L 365,225 M 250,170 C 245,167 255,167 260,170 L 365,230 C 369,232 372,237 372,242 L 372,350 C 372,355 369,360 365,362 L 255,425 C 250,428 245,428 240,425 L 130,362 C 126,360 123,355 123,350 L 123,242 C 123,237 126,232 130,230 L 240,170" stroke="#D4AF37" stroke-width="12" fill="none"/>
+                            </svg>
+                        </div>
+                        <h3 class="pricing-plan-name" data-i18n="pricing.trial.name">Thành Viên Trải Nghiệm</h3>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">FREE</span>
+                        <span class="price-period" data-i18n="pricing.trial.period">/ 14 ngày</span>
+                    </div>
+                    <div class="pricing-features">
+                        <p class="features-label" data-i18n="pricing.features.label">Features Include:</p>
+                        <ul class="features-list features-list-crypto">
+                            <li class="feature-item active">
+                                <span class="feature-icon">✓</span>
+                                <span class="feature-text" data-i18n="pricing.trial.feature1">AI trading</span>
+                            </li>
+                            <li class="feature-item inactive">
+                                <span class="feature-icon">✗</span>
+                                <span class="feature-text" data-i18n="pricing.trial.feature2">Nhận phân tích các dòng Altcoin</span>
+                            </li>
+                            <li class="feature-item inactive">
+                                <span class="feature-icon">✗</span>
+                                <span class="feature-text" data-i18n="pricing.trial.feature3">Định hướng cá nhân</span>
+                            </li>
+                            <li class="feature-item inactive">
+                                <span class="feature-icon">✗</span>
+                                <span class="feature-text" data-i18n="pricing.trial.feature4">Trả lời câu hỏi của thành viên yêu cầu</span>
+                            </li>
+                            <li class="feature-item inactive">
+                                <span class="feature-icon">✗</span>
+                                <span class="feature-text" data-i18n="pricing.trial.feature5">Tài liệu, Khóa học và video</span>
+                            </li>
+                            <li class="feature-item inactive">
+                                <span class="feature-icon">✗</span>
+                                <span class="feature-text" data-i18n="pricing.trial.feature6">Phân tích BTC hàng ngày</span>
+                            </li>
+                            <li class="feature-item inactive">
+                                <span class="feature-icon">✗</span>
+                                <span class="feature-text" data-i18n="pricing.trial.feature7">Truy cập nhật ký</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="https://t.me/black_rosetrading" target="_blank" class="pricing-btn" data-i18n="pricing.button">GET STARTED</a>
+                </div>
+
+                <!-- Biannual Plan (Most Popular) -->
+                <div class="pricing-card featured">
+                    <div class="pricing-card-header">
+                        <div class="pricing-header-top">
+                            <div class="pricing-icon">
+                                <svg width="48" height="48" viewBox="0 0 500 500" fill="none">
+                                    <!-- 4 sliding bars stacked -->
+                                    <rect class="bar-slide bar-1" x="-200" y="120" width="200" height="65" rx="8" stroke="#C9A963" stroke-width="12"/>
+                                    <rect class="bar-slide bar-2" x="-200" y="195" width="200" height="65" rx="8" stroke="#D4AF37" stroke-width="12"/>
+                                    <rect class="bar-slide bar-3" x="-200" y="270" width="200" height="65" rx="8" stroke="#D4AF37" stroke-width="12"/>
+                                    <rect class="bar-slide bar-4" x="-200" y="345" width="200" height="65" rx="8" stroke="#C9A963" stroke-width="12"/>
+                                </svg>
+                            </div>
+                            <div class="pricing-badge" data-i18n="pricing.badge">Most Popular</div>
+                        </div>
+                        <h3 class="pricing-plan-name" data-i18n="pricing.biannual.name" data-futures="Membership +" data-forex="Biannual Membership" data-full="Biannual Membership">Membership +</h3>
+                    </div>
+                    <div class="pricing-price">
+                        <div class="price-sale">
+                            <span class="price-original">$499</span>
+                            <span class="price-amount">$19</span>
+                        </div>
+                        <span class="price-period" data-i18n="pricing.biannual.period">/ Tháng</span>
+                        <div class="price-timer" id="sale-timer">
+                            <span class="timer-icon">⏰</span>
+                            <span class="timer-text" data-i18n="pricing.biannual.timer">Sale ends in:</span>
+                            <span class="timer-countdown" id="countdown">05:00</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <p class="features-label" data-i18n="pricing.features.label">Features Include:</p>
+                        <ul class="features-list features-list-crypto">
+                            <li class="feature-item active">
+                                <span class="feature-icon">✓</span>
+                                <span class="feature-text" data-i18n="pricing.biannual.feature1">Receive Altcoin Analysis</span>
+                            </li>
+                            <li class="feature-item active">
+                                <span class="feature-icon">✓</span>
+                                <span class="feature-text" data-i18n="pricing.biannual.feature2">Personal Guidance</span>
+                            </li>
+                            <li class="feature-item active">
+                                <span class="feature-icon">✓</span>
+                                <span class="feature-text" data-i18n="pricing.biannual.feature3">Answer Member Questions</span>
+                            </li>
+                            <li class="feature-item active">
+                                <span class="feature-icon">✓</span>
+                                <span class="feature-text" data-i18n="pricing.biannual.feature7">Mentor 1:1</span>
+                            </li>
+                            <li class="feature-item inactive">
+                                <span class="feature-icon">✗</span>
+                                <span class="feature-text" data-i18n="pricing.biannual.feature4">Materials, Courses & Videos</span>
+                            </li>
+                            <li class="feature-item inactive">
+                                <span class="feature-icon">✗</span>
+                                <span class="feature-text" data-i18n="pricing.biannual.feature5">Daily BTC Analysis</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="https://t.me/black_rosetrading" target="_blank" class="pricing-btn" data-i18n="pricing.button">GET STARTED</a>
+                </div>
+
+                <!-- Annual Plan -->
+                <div class="pricing-card">
+                    <div class="pricing-card-header">
+                        <div class="pricing-icon">
+                            <svg width="48" height="48" viewBox="0 0 500 500" fill="none">
+                                <!-- Corner boxes -->
+                                <rect class="icon-box-corner corner-1" x="95" y="95" width="60" height="60" rx="8" stroke="#D4AF37" stroke-width="12"/>
+                                <rect class="icon-box-corner corner-2" x="345" y="95" width="60" height="60" rx="8" stroke="#D4AF37" stroke-width="12"/>
+                                <rect class="icon-box-corner corner-3" x="95" y="345" width="60" height="60" rx="8" stroke="#D4AF37" stroke-width="12"/>
+                                <rect class="icon-box-corner corner-4" x="345" y="345" width="60" height="60" rx="8" stroke="#D4AF37" stroke-width="12"/>
+                                <!-- Center box -->
+                                <rect class="icon-box-center" x="210" y="210" width="80" height="80" rx="10" stroke="#D4AF37" stroke-width="12"/>
+                                <!-- Connecting boxes -->
+                                <rect class="icon-connect connect-1" x="130" y="130" width="110" height="110" rx="14" stroke="#C9A963" stroke-width="12"/>
+                                <rect class="icon-connect connect-2" x="260" y="130" width="110" height="110" rx="14" stroke="#C9A963" stroke-width="12"/>
+                                <rect class="icon-connect connect-3" x="130" y="260" width="110" height="110" rx="14" stroke="#C9A963" stroke-width="12"/>
+                                <rect class="icon-connect connect-4" x="260" y="260" width="110" height="110" rx="14" stroke="#C9A963" stroke-width="12"/>
+                            </svg>
+                        </div>
+                        <h3 class="pricing-plan-name" data-i18n="pricing.annual.name" data-futures="Annual Membership +" data-forex="Annual Membership" data-full="Annual Membership">Annual Membership +</h3>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">$1,500</span>
+                        <span class="price-period" data-i18n="pricing.annual.period">/ 12 Month</span>
+                    </div>
+                    <div class="pricing-features">
+                        <p class="features-label" data-i18n="pricing.features.label">Features Include:</p>
+                        <ul class="features-list features-list-crypto">
+                            <li class="feature-item active">
+                                <span class="feature-icon">✓</span>
+                                <span class="feature-text" data-i18n="pricing.annual.feature1">AI trading</span>
+                            </li>
+                            <li class="feature-item active">
+                                <span class="feature-icon">✓</span>
+                                <span class="feature-text" data-i18n="pricing.annual.feature2">Mentor 1:1</span>
+                            </li>
+                            <li class="feature-item active">
+                                <span class="feature-icon">✓</span>
+                                <span class="feature-text" data-i18n="pricing.annual.feature3">Phân tích & tái cơ cấu danh mục cá nhân hoá : zoom / call 1:1</span>
+                            </li>
+                            <li class="feature-item active">
+                                <span class="feature-icon">✓</span>
+                                <span class="feature-text" data-i18n="pricing.annual.feature4">Quyền truy cập sớm vào các phân tích chuyên sâu</span>
+                            </li>
+                            <li class="feature-item active">
+                                <span class="feature-icon">✓</span>
+                                <span class="feature-text" data-i18n="pricing.annual.feature5">Theo sát tâm lý & kế hoạch giao dịch cá nhân</span>
+                            </li>
+                            <li class="feature-item active">
+                                <span class="feature-icon">✓</span>
+                                <span class="feature-text" data-i18n="pricing.annual.feature6">Cập nhật thị trường đa chiều từ nguồn nội bộ BlackRose</span>
+                            </li>
+                            <li class="feature-item active">
+                                <span class="feature-icon">✓</span>
+                                <span class="feature-text" data-i18n="pricing.annual.feature7">Chia sẻ case study thực tế từ team BlackRose</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="https://t.me/black_rosetrading" target="_blank" class="pricing-btn" data-i18n="pricing.button">GET STARTED</a>
+                </div>
+            </div>
+
+            <!-- Payment Methods -->
+            <div class="payment-methods">
+                <h3 class="payment-title" data-i18n="pricing.payment.title">Available Payment methods:</h3>
+                <div class="payment-icons">
+                    <div class="payment-icon">
+                        <img src="images/bitcoin-icon.png" alt="Bitcoin" height="40">
+                    </div>
+                    <div class="payment-icon">
+                        <img src="images/ethereum-icon.png" alt="Ethereum" height="40">
+                    </div>
+                    <div class="payment-icon">
+                        <img src="images/visa-logo.png" alt="Visa" height="30">
+                    </div>
+                    <div class="payment-icon">
+                        <img src="images/mastercard-logo.png" alt="Mastercard" height="30">
+                    </div>
+                </div>
+                <p class="payment-description" data-i18n="pricing.payment.description" data-i18n-html>We support multiple payment options including Crypto, Visa, and Mastercard.<br>Choose what works best for you and get instant access to our discord server.</p>
+            </div>
+
+            <!-- Globe Circle -->
+            <div class="globe-container" id="testimonials">
+                <div class="globe-circle">
+                    <img src="images/globe-wireframe.png" alt="Globe Wireframe" class="globe-image">
+                    <div class="globe-content">
+                        <p class="globe-label" data-i18n="testimonials.badge">{ TESTIMONIALS }</p>
+                        <h2 class="globe-title" data-i18n="testimonials.title" data-i18n-html>Trusted By Traders<br>Worldwide</h2>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials Cards -->
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-user">
+                            <div class="testimonial-avatar">
+                                <img src="images/rw1.jpg?v=1" alt="BillyMilly">
+                            </div>
+                            <div class="testimonial-info">
+                                <h4 class="testimonial-name">BILLYMILLY</h4>
+                                <div class="testimonial-stars">
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text" data-i18n="testimonial.billymilly.text">I've bought mentorships, joined groups, taken courses. Most of it was a waste of time. When I found Black Rose, I was close to giving up. Kane's streams were different. I studied his execution, took notes, and built a checklist. I followed it closely and started trading solo. Two months later, I was up $60K on Apex accounts. My advice: don't copy trades. Understand the reasoning, backtest, and put in the work. This community is the real deal if you take it seriously.</p>
+                    <div class="testimonial-divider"></div>
+                    <div class="testimonial-footer">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 2L11.5 7.5H17L12.5 11L14 16.5L10 13L6 16.5L7.5 11L3 7.5H8.5L10 2Z" fill="rgba(255,255,255,0.6)"/>
+                        </svg>
+                        <span class="testimonial-date" data-i18n="testimonial.billymilly.date">18:32, 19th February 2025</span>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-user">
+                            <div class="testimonial-avatar">
+                                <img src="images/rw2.jpg?v=1" alt="Rick">
+                            </div>
+                            <div class="testimonial-info">
+                                <h4 class="testimonial-name">RICK</h4>
+                                <div class="testimonial-stars">
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text" data-i18n="testimonial.rick.text">I didn't expect this much value when I joined. Most trading communities I've been in were full of hype or random calls. This is different. Every educator here brings a unique style, and for me, it was Lala and his use of Exocharts that really clicked. The live sessions are packed with insight, and the community is serious about growing but also relaxed and helpful. No toxicity, just a focus on getting better together.</p>
+                    <div class="testimonial-divider"></div>
+                    <div class="testimonial-footer">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 2L11.5 7.5H17L12.5 11L14 16.5L10 13L6 16.5L7.5 11L3 7.5H8.5L10 2Z" fill="rgba(255,255,255,0.6)"/>
+                        </svg>
+                        <span class="testimonial-date" data-i18n="testimonial.rick.date">18:23, 11th March 2025</span>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-user">
+                            <div class="testimonial-avatar">
+                                <img src="images/rw3.jpg?v=1" alt="M1">
+                            </div>
+                            <div class="testimonial-info">
+                                <h4 class="testimonial-name">M1</h4>
+                                <div class="testimonial-stars">
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text" data-i18n="testimonial.m1.text">In 2024, I got three five-figure payouts I didn't deserve. I was overconfident, had no real structure, and ended up blowing over £40,000 on accounts plus £20,000 savings. That's when I hit rock bottom. Then I found Kane's Twitter and his Apex payout, which motivated me. I joined Black Rose, watched everything, started taking trading seriously, and my mindset changed. I finally got my first proper payout with Topstep after failing 150 combines. Still a long way to go, but I know I'll get there now.</p>
+                    <div class="testimonial-divider"></div>
+                    <div class="testimonial-footer">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 2L11.5 7.5H17L12.5 11L14 16.5L10 13L6 16.5L7.5 11L3 7.5H8.5L10 2Z" fill="rgba(255,255,255,0.6)"/>
+                        </svg>
+                        <span class="testimonial-date" data-i18n="testimonial.m1.date">16:35, 18th March 2025</span>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-user">
+                            <div class="testimonial-avatar">
+                                <img src="images/rw4.jpg?v=1" alt="BullishTerrier">
+                            </div>
+                            <div class="testimonial-info">
+                                <h4 class="testimonial-name">BULLISHTERRIER</h4>
+                                <div class="testimonial-stars">
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text" data-i18n="testimonial.bullishterrier.text">This is the first paid group I've ever joined and I think I hit the jackpot. The live streams and educational content are next level. I learned so much that I was able to pass my prop firm evaluation and sharpen up my trading in a big way. The trade ideas, the analysis, and the constant back and forth in the community really push you to improve. If you're not in here soaking it up, you're missing out.</p>
+                    <div class="testimonial-divider"></div>
+                    <div class="testimonial-footer">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 2L11.5 7.5H17L12.5 11L14 16.5L10 13L6 16.5L7.5 11L3 7.5H8.5L10 2Z" fill="rgba(255,255,255,0.6)"/>
+                        </svg>
+                        <span class="testimonial-date" data-i18n="testimonial.bullishterrier.date">13:23, 31st March 2025</span>
+                    </div>
+                </div>
+
+                <!-- Testimonial 5 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-user">
+                            <div class="testimonial-avatar">
+                                <img src="images/rw5.jpg?v=1" alt="TradeMaster">
+                            </div>
+                            <div class="testimonial-info">
+                                <h4 class="testimonial-name">TRADEMASTER</h4>
+                                <div class="testimonial-stars">
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text" data-i18n="testimonial.trademaster.text">Joined Black Rose three months ago after burning through several other paid groups. The difference is night and day. Real setups, real trades, real education. Kane and the team actually care about teaching you to be independent. I've passed two prop firm challenges since joining and my consistency has improved massively. Best investment I've made in my trading career.</p>
+                    <div class="testimonial-divider"></div>
+                    <div class="testimonial-footer">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 2L11.5 7.5H17L12.5 11L14 16.5L10 13L6 16.5L7.5 11L3 7.5H8.5L10 2Z" fill="rgba(255,255,255,0.6)"/>
+                        </svg>
+                        <span class="testimonial-date" data-i18n="testimonial.trademaster.date">09:15, 5th April 2025</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section (temporarily hidden) -->
+    <section class="team-section" id="team" style="display: none;">
+        <div class="container">
+            <div class="team-header">
+                <div class="team-title-wrapper">
+                    <p class="team-label" data-i18n="team.label">{ OUR TEAM }</p>
+                    <h2 class="team-title" data-i18n="team.title" data-i18n-html>Led by Top Traders.<br>Proven Results.</h2>
+                </div>
+                <p class="team-description" data-i18n="team.description">Meet the team behind Black Rose, a group of passionate traders committed to empowering your trading success with innovation, insight, and expertise.</p>
+            </div>
+
+            <div class="team-content">
+                <div class="team-tabs">
+                    <span class="team-tab-label">[ 01 ]</span>
+                    <h3 class="team-tab-title" data-i18n="team.futures">FUTURES TEAM</h3>
+                </div>
+
+                <div class="team-grid">
+                    <!-- Team Member 1 -->
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="images/team-kane.jpg" alt="Kane">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">KANE</h4>
+                            <span class="team-role" data-i18n="team.role.founder">Founder</span>
+                        </div>
+                        <a href="#" class="team-social">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Team Member 2 -->
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="images/team-alex.jpg" alt="Alex">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">ALEX</h4>
+                            <span class="team-role" data-i18n="team.role.founder">Founder</span>
+                        </div>
+                        <a href="#" class="team-social">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Team Member 3 -->
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="images/team-juno.jpg" alt="Juno">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">JUNO</h4>
+                            <span class="team-role" data-i18n="team.role.team">Team</span>
+                        </div>
+                        <a href="#" class="team-social">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Team Member 4 -->
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="images/team-bray.jpg" alt="Bray">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">BRAY</h4>
+                            <span class="team-role" data-i18n="team.role.mentor">Mentor</span>
+                        </div>
+                        <a href="#" class="team-social">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Team Member 5 -->
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="images/team-mike.jpg" alt="Mike">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">MIKE</h4>
+                            <span class="team-role" data-i18n="team.role.mentor">Mentor</span>
+                        </div>
+                        <a href="#" class="team-social">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Team Member 6 -->
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="images/team-leo.jpg" alt="Leo">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">LEO</h4>
+                            <span class="team-role" data-i18n="team.role.mentor">Mentor</span>
+                        </div>
+                        <a href="#" class="team-social">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Crypto Team -->
+            <div class="team-content" style="margin-top: 80px;">
+                <div class="team-tabs">
+                    <span class="team-tab-label">[ 02 ]</span>
+                    <h3 class="team-tab-title" data-i18n="team.crypto">CRYPTO TEAM</h3>
+                </div>
+
+                <div class="team-grid">
+                    <!-- Crypto Team Member 1 -->
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="images/team-lala.jpg" alt="Lala">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">LALA</h4>
+                            <span class="team-role" data-i18n="team.role.team">Team</span>
+                        </div>
+                        <a href="#" class="team-social">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Crypto Team Member 2 -->
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="images/team-miz.jpg" alt="Miz">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">MIZ</h4>
+                            <span class="team-role" data-i18n="team.role.team">Team</span>
+                        </div>
+                        <a href="#" class="team-social">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Crypto Team Member 3 -->
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="images/team-deda.jpg" alt="Deda">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">DEDA</h4>
+                            <span class="team-role" data-i18n="team.role.mentor">Mentor</span>
+                        </div>
+                        <a href="#" class="team-social">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Crypto Team Member 4 -->
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="images/team-cryart.jpg" alt="CryArt">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">CRYART</h4>
+                            <span class="team-role" data-i18n="team.role.mentor">Mentor</span>
+                        </div>
+                        <a href="#" class="team-social">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Crypto Team Member 5 -->
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="images/team-ken.jpg" alt="Ken">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">KEN</h4>
+                            <span class="team-role" data-i18n="team.role.mentor">Mentor</span>
+                        </div>
+                        <a href="#" class="team-social">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Articles Section -->
+    <section class="blog-section" id="blog">
+        <div class="container">
+            <div class="blog-header">
+                <p class="blog-label" data-i18n="blog.label">{ BLOG ARTICLES }</p>
+                <h2 class="blog-title" data-i18n="blog.title">Insights, Ideas & Industry Trends</h2>
+            </div>
+
+            <div class="blog-grid">
+                <!-- Blog Article 1 -->
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog-confidence.png" alt="How to build confidence in trading">
+                        <div class="blog-image-overlay">
+                            <h3 class="blog-image-title">How to build confidence in trading?</h3>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <h4 class="blog-card-title" data-i18n="blog.article1.title">How to Build Confidence in Trading</h4>
+                        <a href="blog-confidence.html" class="blog-read-more" data-i18n="blog.read_more">Read More</a>
+                    </div>
+                </div>
+
+                <!-- Blog Article 2 -->
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog-disciplined.png" alt="How to stay disciplined">
+                        <div class="blog-image-overlay">
+                            <h3 class="blog-image-title">How to stay disciplined?</h3>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <h4 class="blog-card-title" data-i18n="blog.article2.title">How to Stay Disciplined as a Trader</h4>
+                        <a href="blog-disciplined.html" class="blog-read-more" data-i18n="blog.read_more">Read More</a>
+                    </div>
+                </div>
+
+                <!-- Blog Article 3 -->
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog-trades.png" alt="How many trades per day">
+                        <div class="blog-image-overlay">
+                            <h3 class="blog-image-title">How many trades per day?</h3>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <h4 class="blog-card-title" data-i18n="blog.article3.title">How Many Trades Should I Take Per Day?</h4>
+                        <a href="blog-trades.html" class="blog-read-more" data-i18n="blog.read_more">Read More</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="blog-footer">
+                <a href="blog.html" class="blog-see-more" data-i18n="blog.see_more">See More Blogs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="faq-header">
+                <p class="faq-label" data-i18n="faq.label">{ FREQUENTLY ASKED QUESTION }</p>
+                <h2 class="faq-title" data-i18n="faq.title" data-i18n-html>Got Questions? We've<br>Got Answers!</h2>
+            </div>
+
+            <div class="faq-list">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-i18n="faq.q1">What is Black Rose?</h3>
+                        <span class="faq-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq.a1">Black Rose is a premium trading community designed for futures and crypto traders. We provide daily live streams, market analysis, trade ideas, educational content, and a supportive community to help you grow as a trader.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-i18n="faq.q2">How often are the Live Steams inside Black Rose?</h3>
+                        <span class="faq-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq.a2">We host daily live streams during market hours, covering both futures and crypto markets. Our educators stream throughout the day to provide real-time market analysis and trading opportunities.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-i18n="faq.q3">Do you document your trading models inside?</h3>
+                        <span class="faq-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq.a3">Yes! We provide comprehensive documentation of our trading models, strategies, and methodologies. Members get access to detailed guides, video tutorials, and written resources explaining our approach to the markets.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-i18n="faq.q4">What Assets are Traded inside Black Rose?</h3>
+                        <span class="faq-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq.a4">We focus on major futures contracts (ES, NQ, CL, GC) and cryptocurrency pairs (BTC, ETH, and selected altcoins). Our team specializes in both markets to provide diverse trading opportunities.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-i18n="faq.q5">Do you offer Signals?</h3>
+                        <span class="faq-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq.a5">We share trade ideas and setups, but we're not a signal service. Our focus is on education and helping you develop the skills to identify your own trading opportunities independently.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 6 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-i18n="faq.q6">What kind of educational content is available?</h3>
+                        <span class="faq-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq.a6">We offer video courses, live Q&A sessions, market analysis breakdowns, psychology modules, risk management guides, and platform tutorials. Content is regularly updated and covers beginner to advanced topics.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 7 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-i18n="faq.q7">Do you provide Mentorships?</h3>
+                        <span class="faq-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq.a7">Yes! We offer 1-on-1 mentorship programs for members looking for personalized guidance. Our experienced mentors work with you to develop a trading plan tailored to your goals and style.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 8 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-i18n="faq.q8">Do you offer refunds?</h3>
+                        <span class="faq-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq.a8">We offer a 7-day money-back guarantee for monthly subscriptions. If you're not satisfied with the value we provide, contact our support team within 7 days of purchase for a full refund.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta-section">
+        <div class="container">
+            <div class="final-cta-content">
+                <!-- Radar Globe Container -->
+                <div class="globe-container">
+                    <div class="radar-component">
+                        <!-- Inner background -->
+                        <div class="inner-background"></div>
+
+                        <!-- Inner outlines -->
+                        <div class="inner-outlines">
+                            <div class="outline-vertical"></div>
+                            <div class="outline-horizontal"></div>
+                            <div class="outline-circle circle-1"></div>
+                            <div class="outline-circle circle-2"></div>
+                            <div class="outline-circle circle-3"></div>
+                            <div class="outline-circle circle-4"></div>
+                        </div>
+
+                        <!-- Light beam -->
+                        <div class="light-beam"></div>
+
+                        <!-- Border highlight -->
+                        <div class="border-highlight"></div>
+
+                        <!-- Radar Dots -->
+                        <div class="radar-dots">
+                            <div class="radar-dot dot-1"></div>
+                            <div class="radar-dot dot-2"></div>
+                            <div class="radar-dot dot-3"></div>
+                            <div class="radar-dot dot-4"></div>
+                            <div class="radar-dot dot-5"></div>
+                            <div class="radar-dot dot-6"></div>
+                            <div class="radar-dot dot-7"></div>
+                        </div>
+                    </div>
+
+                    <!-- Floating Avatars -->
+                    <div class="floating-avatar avatar-1">
+                        <img src="images/avatar1.jpg" alt="Trader">
+                    </div>
+                    <div class="floating-avatar avatar-2">
+                        <img src="images/avatar2.jpg" alt="Trader">
+                    </div>
+                    <div class="floating-avatar avatar-3">
+                        <img src="images/avatar3.jpg" alt="Trader">
+                    </div>
+                    <div class="floating-avatar avatar-4">
+                        <img src="images/avatar4.jpg" alt="Trader">
+                    </div>
+                    <div class="floating-avatar avatar-5">
+                        <img src="images/avatar5.jpg" alt="Trader">
+                    </div>
+                </div>
+
+                <div class="final-cta-text">
+                    <h2 class="final-cta-title" data-i18n="cta.title" data-i18n-html>We Don't Copy Signals,<br>We Create Trends.</h2>
+                    <p class="final-cta-description" data-i18n="cta.description" data-i18n-html>Join our private ecosystem of serious traders building<br>consistency together.</p>
+                    <a href="https://t.me/black_rosetrading" target="_blank" class="final-cta-button" data-i18n="cta.button">BECOME MEMBER</a>
+                    <p class="final-cta-note" data-i18n="cta.note">Instant access. Cancel anytime.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-left">
+                    <div class="newsletter-mockup">
+                        <img src="images/black_rose.png" alt="Black Rose App" class="mockup-image">
+                    </div>
+                </div>
+
+                <div class="newsletter-center">
+                    <h2 class="newsletter-title" data-i18n="newsletter.title">Join Our News Letter</h2>
+                    <p class="newsletter-description" data-i18n="newsletter.description" data-i18n-html>Subscribe for sharp market insights and<br>smarter trading ideas delivered weekly.</p>
+                </div>
+
+                <div class="newsletter-right">
+                    <form class="newsletter-form">
+                        <input type="email" data-i18n-placeholder="newsletter.placeholder" placeholder="name@example.com" class="newsletter-input" required>
+                        <button type="submit" class="newsletter-button" data-i18n="newsletter.button">SUBSCRIBE</button>
+                    </form>
+                    <p class="newsletter-privacy" data-i18n="newsletter.privacy" data-i18n-html>To see how we may use your information take a<br>look at our <a href="/privacy.html">privacy policy</a>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="footer-logo">
+                        <a href="#home" class="footer-logo-link">
+                            <img src="images/logo_blackrose.png?v=2" alt="Black Rose" class="footer-logo-image">
+                        </a>
+                    </div>
+                    <p class="footer-tagline" data-i18n="footer.tagline" data-i18n-html>Where Trader's are<br>Engineered.</p>
+                </div>
+
+                <div class="footer-center">
+                    <div class="footer-section">
+                        <h4 class="footer-section-title" data-i18n="footer.nav.title">NAVIGATION</h4>
+                        <ul class="footer-links">
+                            <li><a href="#features" data-i18n="nav.features">FEATURES</a></li>
+                            <li><a href="#teams" data-i18n="nav.teams">TEAMS</a></li>
+                            <li><a href="#pricing" data-i18n="nav.pricing">PRICING</a></li>
+                            <li><a href="#testimonials" data-i18n="nav.testimonials">TESTIMONIALS</a></li>
+                            <li><a href="#partners" data-i18n="nav.partners">PARTNERS</a></li>
+                            <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-right">
+                    <div class="footer-section">
+                        <h4 class="footer-section-title" data-i18n="footer.follow.title">FOLLOW US</h4>
+                        <ul class="footer-links">
+                            <li><a href="#twitter" data-i18n="footer.twitter">TWITTER (X)</a></li>
+                            <li><a href="#instagram" data-i18n="footer.instagram">INSTAGRAM</a></li>
+                            <li><a href="#youtube" data-i18n="footer.youtube">YOUTUBE</a></li>
+                            <li><a href="https://www.facebook.com/share/14nBvDWhp4/?mibextid=wwXIfr" target="_blank" rel="noopener">FACEBOOK</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Legal Disclaimer Section -->
+    <section class="legal-bar">
+        <div class="container">
+            <div class="legal-top">
+                <p class="legal-copy">&copy; 2025 BlackRose Trading. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="/privacy.html">Privacy Policy</a>
+                    <a href="#cookie">Cookie Policy</a>
+                </div>
+                <a href="https://t.me/tuan1403" class="legal-credit" target="_blank" rel="noopener">
+                    <span class="legal-credit-icon" aria-hidden="true">
+                        <svg viewBox="0 0 32 32" role="presentation" focusable="false">
+                            <path d="M6 20L20 6l6 6L12 26l-6 0 0-6z" />
+                            <path d="M6 26h6" />
+                        </svg>
+                    </span>
+                    <span>Website Made By <strong>CUNIUNHIM</strong></span>
+                </a>
+            </div>
+            <p class="legal-disclaimer">
+                Futures and forex trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the initial investment.
+                Risk capital is money that can be lost without jeopardizing ones' financial security or life style. Only risk capital should be used for trading and only those
+                with sufficient risk capital should consider trading. Testimonials appearing on this website may not be representative of other clients or customers and are not
+                a guarantee of future performance or success. Past performance is not necessarily indicative of future results. <a href="risk.html">View Full Risk Disclosure.</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Telegram Support Widget -->
+    <div class="telegram-widget">
+        <div class="telegram-chat-bubble" id="telegram-bubble">
+            <p data-i18n="telegram.message">Hello, do you need support?</p>
+            <button class="telegram-close-btn" id="telegram-close">×</button>
+        </div>
+        <a href="https://t.me/alexandorosnguyen_BlackRose" target="_blank" class="telegram-button" id="telegram-btn">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="white">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.67-.52.36-.99.53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.37-.49 1.03-.74 4.04-1.76 6.74-2.92 8.09-3.49 3.85-1.61 4.65-1.89 5.17-1.9.11 0 .37.03.54.17.14.12.18.28.2.44.02.09.04.33.02.51z"/>
+            </svg>
+        </a>
+    </div>
+
+    <script src="js/i18n.js?v=13"></script>
+    <script src="js/main.js?v=9"></script>
+</body>
+</html>

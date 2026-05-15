@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlackRose Blog - Insights, Ideas & Trends</title>
+    <meta name="description" content="Explore the latest BlackRose articles covering trading psychology, futures, crypto, and professional strategy.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="images/logo_blackrose.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/logo_blackrose.png">
+    <link rel="apple-touch-icon" href="images/logo_blackrose.png">
+    <link rel="stylesheet" href="css/style.css?v=253">
+    <link rel="stylesheet" href="css/blog.css?v=10">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-image: url('images/background.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 0;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="privacy-overlay"></div>
+
+    <!-- Fixed Header Navigation -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="nav-logo">
+                    <a href="index.html#home" class="logo-link">
+                        <img src="images/logo_blackrose.png?v=2" alt="Black Rose" class="logo-image">
+                    </a>
+                </div>
+
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html#features" class="nav-link" data-i18n="nav.features">FEATURES</a></li>
+                    <!-- <li><a href="index.html#team" class="nav-link" data-i18n="nav.teams">TEAMS</a></li> -->
+                    <li><a href="index.html#testimonials" class="nav-link" data-i18n="nav.testimonials">TESTIMONIALS</a></li>
+                    <li><a href="index.html#pricing" class="nav-link" data-i18n="nav.pricing">PRICING</a></li>
+                    <li><a href="index.html#partners" class="nav-link" data-i18n="nav.partners">PARTNERS</a></li>
+                    <li><a href="index.html#faq" class="nav-link" data-i18n="nav.faq">FAQ</a></li>
+                    <li><a href="blog.html" class="nav-link active">BLOG</a></li>
+
+                    <li class="mobile-menu-cta">
+                        <a href="https://t.me/black_rosetrading" target="_blank" class="btn-mobile-join">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.67-.52.36-.99.53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.37-.49 1.03-.74 4.04-1.76 6.74-2.92 8.09-3.49 3.85-1.61 4.65-1.89 5.17-1.9.11 0 .37.03.54.17.14.12.18.28.2.44.02.09.04.33.02.51z"/>
+                            </svg>
+                            JOIN BLACK ROSE
+                        </a>
+                    </li>
+
+                    <li class="mobile-menu-rating">
+                        <svg class="trustpilot-icon" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#C9A963"/>
+                        </svg>
+                        <span>5/5 ★ 52+ Reviews</span>
+                    </li>
+                </ul>
+
+                <div class="nav-right">
+                    <div class="nav-actions">
+                        <a href="https://t.me/black_rosetrading" target="_blank" class="btn btn-discord">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.67-.52.36-.99.53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.37-.49 1.03-.74 4.04-1.76 6.74-2.92 8.09-3.49 3.85-1.61 4.65-1.89 5.17-1.9.11 0 .37.03.54.17.14.12.18.28.2.44.02.09.04.33.02.51z"/>
+                            </svg>
+                            <span data-i18n="nav.join">JOIN BLACK ROSE</span>
+                        </a>
+                    </div>
+
+                    <div class="language-selector">
+                        <button class="language-btn" id="language-btn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <line x1="2" y1="12" x2="22" y2="12"/>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                            </svg>
+                            <span id="current-lang">EN</span>
+                        </button>
+                        <div class="language-dropdown" id="language-dropdown">
+                            <button class="language-option" data-lang="en">
+                                <span class="flag">EN</span>
+                                <span>English</span>
+                            </button>
+                            <button class="language-option" data-lang="vi">
+                                <span class="flag">VI</span>
+                                <span>Vietnamese</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="hamburger" id="nav-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Partner Ticker -->
+    <div class="partner-ticker">
+        <div class="ticker-track">
+            <div class="ticker-content">
+                <span class="ticker-item">
+                    <img src="images/binance.svg" alt="Binance">
+                    <a href="https://accounts.binance.com/register" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/bitget.svg" alt="Bitget">
+                    <a href="https://partner.bitget.com/bg/71DEMU" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/bybit.svg" alt="Bybit">
+                    <a href="https://www.bybit.com/en/sign-up" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/okx.PNG" alt="OKX">
+                    <a href="https://www.okx.com/join" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/binance.svg" alt="Binance">
+                    <a href="https://accounts.binance.com/register" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/bitget.svg" alt="Bitget">
+                    <a href="https://partner.bitget.com/bg/71DEMU" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/bybit.svg" alt="Bybit">
+                    <a href="https://www.bybit.com/en/sign-up" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+                <span class="ticker-item">
+                    <img src="images/okx.PNG" alt="OKX">
+                    <a href="https://www.okx.com/join" class="ticker-btn" data-i18n="ticker.signup" target="_blank" rel="noopener">SIGN UP</a>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <section class="blog-hero">
+            <div class="container">
+                <p class="blog-hero-label" data-i18n="blog.label">{ BLOG ARTICLES }</p>
+                <h1 class="blog-hero-title" data-i18n="blog.hero.title" data-i18n-html>Insights, Ideas & Industry Trends</h1>
+            </div>
+        </section>
+
+        <section class="blog-grid-section">
+            <div class="container">
+                <div class="blog-grid">
+                    <!-- 15 blog cards replicating content -->
+                    <article class="blog-card">
+                        <a href="blog-confidence.html" class="blog-card-link">
+                            <div class="blog-image">
+                                <img src="images/blog-confidence.png" alt="How to Build Confidence in Trading">
+                            </div>
+                            <div class="blog-card-content">
+                                <h4 class="blog-card-title" data-i18n="blog.article1.title">How to Build Confidence in Trading</h4>
+                                <span class="blog-read-more" data-i18n="blog.read_more">Read More</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="blog-card">
+                        <a href="blog-disciplined.html" class="blog-card-link">
+                            <div class="blog-image">
+                                <img src="images/blog-disciplined.png" alt="How to Stay Disciplined">
+                            </div>
+                            <div class="blog-card-content">
+                                <h4 class="blog-card-title" data-i18n="blog.article2.title">How to Stay Disciplined as a Trader</h4>
+                                <span class="blog-read-more" data-i18n="blog.read_more">Read More</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="blog-card">
+                        <a href="blog-trades.html" class="blog-card-link">
+                            <div class="blog-image">
+                                <img src="images/blog-trades.png" alt="How Many Trades per Day">
+                            </div>
+                            <div class="blog-card-content">
+                                <h4 class="blog-card-title" data-i18n="blog.article3.title">How Many Trades Should I Take Per Day?</h4>
+                                <span class="blog-read-more" data-i18n="blog.read_more">Read More</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="blog-card">
+                        <a href="blog-trading-plan.html" class="blog-card-link">
+                            <div class="blog-image">
+                                <img src="images/blog-trading-plan.png" alt="Trading Plan">
+                            </div>
+                            <div class="blog-card-content">
+                                <h4 class="blog-card-title" data-i18n="blog.article4.title">Why Every Trader Needs a Trading Plan</h4>
+                                <span class="blog-read-more" data-i18n="blog.read_more">Read More</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="blog-card">
+                        <a href="blog-emotions.html" class="blog-card-link">
+                            <div class="blog-image">
+                                <img src="images/emotions-in-trading.png" alt="Emotions in Trading">
+                            </div>
+                            <div class="blog-card-content">
+                                <h4 class="blog-card-title" data-i18n="blog.article5.title">Emotions in Trading</h4>
+                                <span class="blog-read-more" data-i18n="blog.read_more">Read More</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="blog-card">
+                        <a href="blog-volatility.html" class="blog-card-link">
+                            <div class="blog-image">
+                                <img src="images/what-is-volatility.png" alt="What is Volatility">
+                            </div>
+                            <div class="blog-card-content">
+                                <h4 class="blog-card-title" data-i18n="blog.article6.title">What is Volatility</h4>
+                                <span class="blog-read-more" data-i18n="blog.read_more">Read More</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="blog-card">
+                        <a href="blog-hedge-funds.html" class="blog-card-link">
+                            <div class="blog-image">
+                                <img src="images/what-are-hedge-funds.png" alt="What are Hedge Funds">
+                            </div>
+                            <div class="blog-card-content">
+                                <h4 class="blog-card-title" data-i18n="blog.article7.title">What are Hedge Funds</h4>
+                                <span class="blog-read-more" data-i18n="blog.read_more">Read More</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="blog-card">
+                        <a href="blog-market-making.html" class="blog-card-link">
+                            <div class="blog-image">
+                                <img src="images/what-is-market-making.png" alt="What is Market Making">
+                            </div>
+                            <div class="blog-card-content">
+                                <h4 class="blog-card-title" data-i18n="blog.article8.title">What is Market Making?</h4>
+                                <span class="blog-read-more" data-i18n="blog.read_more">Read More</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="blog-card">
+                        <a href="blog-nq-mini.html" class="blog-card-link">
+                            <div class="blog-image">
+                                <img src="images/what-is-the-mq-mini-contract.png" alt="NQ Mini Contract">
+                            </div>
+                            <div class="blog-card-content">
+                                <h4 class="blog-card-title" data-i18n="blog.article9.title">What is the NQ Mini Contract?</h4>
+                                <span class="blog-read-more" data-i18n="blog.read_more">Read More</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="blog-card">
+                        <a href="blog-futures-time.html" class="blog-card-link">
+                            <div class="blog-image">
+                                <img src="images/futures-markets-time.png" alt="Futures Market Time">
+                            </div>
+                            <div class="blog-card-content">
+                                <h4 class="blog-card-title" data-i18n="blog.article10.title">Futures Markets Time</h4>
+                                <span class="blog-read-more" data-i18n="blog.read_more">Read More</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="blog-card">
+                        <a href="blog-trading-gambling.html" class="blog-card-link">
+                            <div class="blog-image">
+                                <img src="images/is-trading-gambling.png" alt="Is Trading Gambling">
+                            </div>
+                            <div class="blog-card-content">
+                                <h4 class="blog-card-title" data-i18n="blog.article11.title">Is Trading Gambling?</h4>
+                                <span class="blog-read-more" data-i18n="blog.read_more">Read More</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="blog-card">
+                        <a href="blog-money-start.html" class="blog-card-link">
+                            <div class="blog-image">
+                                <img src="images/how-much-money-do-you-need-to-start.png" alt="How Much Money to Start Trading">
+                            </div>
+                            <div class="blog-card-content">
+                                <h4 class="blog-card-title" data-i18n="blog.article12.title">How much money do you need to start?</h4>
+                                <span class="blog-read-more" data-i18n="blog.read_more">Read More</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="blog-card">
+                        <a href="blog-trading-profitable.html" class="blog-card-link">
+                            <div class="blog-image">
+                                <img src="images/is-trading-profitable.png" alt="Is Trading Profitable">
+                            </div>
+                            <div class="blog-card-content">
+                                <h4 class="blog-card-title" data-i18n="blog.article13.title">Is Trading Profitable?</h4>
+                                <span class="blog-read-more" data-i18n="blog.read_more">Read More</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="blog-card">
+                        <a href="blog-futures-market-work.html" class="blog-card-link">
+                            <div class="blog-image">
+                                <img src="images/how-does-the-futures-market-work.png" alt="How does Futures Market Work">
+                            </div>
+                            <div class="blog-card-content">
+                                <h4 class="blog-card-title" data-i18n="blog.article14.title">How does Futures Market work?</h4>
+                                <span class="blog-read-more" data-i18n="blog.read_more">Read More</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="blog-card">
+                        <a href="blog-what-is-trading.html" class="blog-card-link">
+                            <div class="blog-image">
+                                <img src="images/what-is-trading.png" alt="What is Trading">
+                            </div>
+                            <div class="blog-card-content">
+                                <h4 class="blog-card-title" data-i18n="blog.article15.title">What is trading?</h4>
+                                <span class="blog-read-more" data-i18n="blog.read_more">Read More</span>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="footer-logo">
+                        <a href="index.html#home" class="footer-logo-link">
+                            <img src="images/logo_blackrose.png?v=2" alt="Black Rose" class="footer-logo-image">
+                        </a>
+                    </div>
+                    <p class="footer-tagline" data-i18n="footer.tagline" data-i18n-html>Where Trader's are<br>Engineered.</p>
+                </div>
+
+                <div class="footer-center">
+                    <div class="footer-section">
+                        <h4 class="footer-section-title" data-i18n="footer.nav.title">NAVIGATION</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html#features" data-i18n="nav.features">FEATURES</a></li>
+                            <!-- <li><a href="index.html#team" data-i18n="nav.teams">TEAMS</a></li> -->
+                            <li><a href="index.html#pricing" data-i18n="nav.pricing">PRICING</a></li>
+                            <li><a href="index.html#testimonials" data-i18n="nav.testimonials">TESTIMONIALS</a></li>
+                            <li><a href="index.html#partners" data-i18n="nav.partners">PARTNERS</a></li>
+                            <li><a href="index.html#faq" data-i18n="nav.faq">FAQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-right">
+                    <div class="footer-section">
+                        <h4 class="footer-section-title" data-i18n="footer.follow.title">FOLLOW US</h4>
+                        <ul class="footer-links">
+                            <li><a href="#twitter" data-i18n="footer.twitter">TWITTER (X)</a></li>
+                            <li><a href="#instagram" data-i18n="footer.instagram">INSTAGRAM</a></li>
+                            <li><a href="#youtube" data-i18n="footer.youtube">YOUTUBE</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Legal Disclaimer Section -->
+    <section class="legal-bar">
+        <div class="container">
+            <div class="legal-top">
+                <p class="legal-copy">&copy; 2025 BlackRose Trading. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="#cookie">Cookie Policy</a>
+                </div>
+                <a href="#contact" class="legal-credit">
+                    <span class="legal-credit-icon" aria-hidden="true">
+                        <svg viewBox="0 0 32 32" role="presentation" focusable="false">
+                            <path d="M6 20L20 6l6 6L12 26l-6 0 0-6z" />
+                            <path d="M6 26h6" />
+                        </svg>
+                    </span>
+                    <span>Website Made By <strong>CUNIUNHIM</strong></span>
+                </a>
+            </div>
+            <p class="legal-disclaimer">
+                Futures and forex trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the initial investment.
+                Risk capital is money that can be lost without jeopardizing ones' financial security or life style. Only risk capital should be used for trading and only those
+                with sufficient risk capital should consider trading. Testimonials appearing on this website may not be representative of other clients or customers and are not
+                a guarantee of future performance or success. Past performance is not necessarily indicative of future results. <a href="risk.html">View Full Risk Disclosure.</a>
+            </p>
+        </div>
+    </section>
+
+    <script src="js/i18n.js?v=13"></script>
+    <script src="js/main.js?v=9"></script>
+</body>
+</html>
